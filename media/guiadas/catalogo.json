@@ -1,0 +1,91 @@
+{
+ "version": 1,
+ "sesiones": [
+  {
+   "id": "respira-soltar-dia",
+   "tipo": "guiada",
+   "categoria": "respiracion",
+   "titulo": {
+    "es": "Respira y suelta el día",
+    "en": "Breathe and let go of the day",
+    "pt": "Respire e solte o dia",
+    "fr": "Respire et lâche ta journée",
+    "de": "Atme und lass den Tag los",
+    "it": "Respira e lascia andare la giornata",
+    "ja": "呼吸して一日を手放す",
+    "ko": "숨 쉬며 하루를 내려놓기",
+    "zh": "呼吸，放下这一天"
+   },
+   "descripcion": {
+    "es": "Una respiración guiada para bajar el ritmo y soltar la tensión del día.",
+    "en": "A guided breathing practice to slow down and release the tension of the day.",
+    "pt": "Uma respiração guiada para desacelerar e soltar a tensão do dia.",
+    "fr": "Une respiration guidée pour ralentir et relâcher les tensions de la journée.",
+    "de": "Eine geführte Atemübung, um runterzukommen und die Anspannung des Tages loszulassen.",
+    "it": "Una respirazione guidata per rallentare e sciogliere la tensione della giornata.",
+    "ja": "ペースを落として、一日の緊張を手放すための呼吸ガイド。",
+    "ko": "속도를 늦추고 하루의 긴장을 풀어 주는 호흡 가이드.",
+    "zh": "一段引导式呼吸，帮你放慢节奏，释放一天的紧绷。"
+   },
+   "duracionMin": 6,
+   "audio": {
+    "es": "guiadas/es/respira-soltar-dia.m4a",
+    "en": "guiadas/en/respira-soltar-dia.m4a",
+    "pt": "guiadas/pt/respira-soltar-dia.m4a",
+    "fr": "guiadas/fr/respira-soltar-dia.m4a",
+    "de": "guiadas/de/respira-soltar-dia.m4a",
+    "it": "guiadas/it/respira-soltar-dia.m4a",
+    "ja": "guiadas/ja/respira-soltar-dia.m4a",
+    "ko": "guiadas/ko/respira-soltar-dia.m4a",
+    "zh": "guiadas/zh/respira-soltar-dia.m4a"
+   },
+   "gratis": true,
+   "objetivos": [
+    "estres",
+    "dormir"
+   ]
+  },
+  {
+   "id": "calma-rapida",
+   "tipo": "guiada",
+   "categoria": "estres",
+   "titulo": {
+    "es": "Calma rápida",
+    "en": "Quick calm",
+    "pt": "Calma rápida",
+    "fr": "Calme express",
+    "de": "Schnelle Ruhe",
+    "it": "Calma rapida",
+    "ja": "クイック・リラックス",
+    "ko": "빠르게 찾는 평온",
+    "zh": "快速平静"
+   },
+   "descripcion": {
+    "es": "Para cuando la mente va a mil: respiración y anclaje con los sentidos.",
+    "en": "For when your mind is racing: breathing and grounding through your senses.",
+    "pt": "Para quando a mente está a mil: respiração e ancoragem pelos sentidos.",
+    "fr": "Quand ton esprit s’emballe : respiration et ancrage par les sens.",
+    "de": "Wenn die Gedanken rasen: Atmung und Erdung über die Sinne.",
+    "it": "Quando la mente corre: respiro e radicamento attraverso i sensi.",
+    "ja": "頭がいっぱいの時に。呼吸と五感で今に戻ります。",
+    "ko": "마음이 너무 바쁠 때, 호흡과 감각으로 지금에 머물기.",
+    "zh": "当思绪纷乱时：用呼吸和感官回到当下。"
+   },
+   "duracionMin": 4,
+   "audio": {
+    "es": "guiadas/es/calma-rapida.m4a",
+    "en": "guiadas/en/calma-rapida.m4a",
+    "pt": "guiadas/pt/calma-rapida.m4a",
+    "fr": "guiadas/fr/calma-rapida.m4a",
+    "de": "guiadas/de/calma-rapida.m4a",
+    "it": "guiadas/it/calma-rapida.m4a"
+   },
+   "gratis": true,
+   "objetivos": [
+    "ansiedad",
+    "estres"
+   ]
+  }
+ ],
+ "programas": []
+}
