@@ -161,7 +161,10 @@
     "pt": "guiadas/pt/respiracion-478.m4a",
     "fr": "guiadas/fr/respiracion-478.m4a",
     "de": "guiadas/de/respiracion-478.m4a",
-    "it": "guiadas/it/respiracion-478.m4a"
+    "it": "guiadas/it/respiracion-478.m4a",
+    "ja": "guiadas/ja/respiracion-478.m4a",
+    "ko": "guiadas/ko/respiracion-478.m4a",
+    "zh": "guiadas/zh/respiracion-478.m4a"
    },
    "gratis": false,
    "objetivos": [
@@ -201,7 +204,8 @@
     "pt": "guiadas/pt/soltar-preocupaciones.m4a",
     "fr": "guiadas/fr/soltar-preocupaciones.m4a",
     "de": "guiadas/de/soltar-preocupaciones.m4a",
-    "it": "guiadas/it/soltar-preocupaciones.m4a"
+    "it": "guiadas/it/soltar-preocupaciones.m4a",
+    "ja": "guiadas/ja/soltar-preocupaciones.m4a"
    },
    "gratis": false,
    "objetivos": [
@@ -235,14 +239,17 @@
     "ko": "몸 구석구석에 주의를 기울이며 발끝부터 머리까지 긴장을 풀어요.",
     "zh": "带着觉察扫描全身，从脚到头释放紧绷。"
    },
-   "duracionMin": 5,
+   "duracionMin": 6,
    "audio": {
     "es": "guiadas/es/escaneo-corporal.m4a",
     "en": "guiadas/en/escaneo-corporal.m4a",
     "pt": "guiadas/pt/escaneo-corporal.m4a",
     "fr": "guiadas/fr/escaneo-corporal.m4a",
     "de": "guiadas/de/escaneo-corporal.m4a",
-    "it": "guiadas/it/escaneo-corporal.m4a"
+    "it": "guiadas/it/escaneo-corporal.m4a",
+    "ja": "guiadas/ja/escaneo-corporal.m4a",
+    "ko": "guiadas/ko/escaneo-corporal.m4a",
+    "zh": "guiadas/zh/escaneo-corporal.m4a"
    },
    "gratis": false,
    "objetivos": [
@@ -283,7 +290,8 @@
     "pt": "guiadas/pt/relajacion-muscular.m4a",
     "fr": "guiadas/fr/relajacion-muscular.m4a",
     "de": "guiadas/de/relajacion-muscular.m4a",
-    "it": "guiadas/it/relajacion-muscular.m4a"
+    "it": "guiadas/it/relajacion-muscular.m4a",
+    "ja": "guiadas/ja/relajacion-muscular.m4a"
    },
    "gratis": false,
    "objetivos": [
