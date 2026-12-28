@@ -78,14 +78,930 @@
     "pt": "guiadas/pt/calma-rapida.m4a",
     "fr": "guiadas/fr/calma-rapida.m4a",
     "de": "guiadas/de/calma-rapida.m4a",
-    "it": "guiadas/it/calma-rapida.m4a"
+    "it": "guiadas/it/calma-rapida.m4a",
+    "ko": "guiadas/ko/calma-rapida.m4a",
+    "zh": "guiadas/zh/calma-rapida.m4a"
    },
    "gratis": true,
    "objetivos": [
     "ansiedad",
     "estres"
    ]
+  },
+  {
+   "id": "ola-ansiedad",
+   "tipo": "guiada",
+   "categoria": "estres",
+   "titulo": {
+    "es": "Cuando llega una ola de ansiedad",
+    "en": "When a wave of anxiety arrives",
+    "pt": "Quando chega uma onda de ansiedade",
+    "fr": "Quand arrive une vague d’anxiété",
+    "de": "Wenn eine Welle der Angst kommt",
+    "it": "Quando arriva un’onda d’ansia",
+    "ja": "不安の波が来たときに",
+    "ko": "불안의 파도가 밀려올 때",
+    "zh": "当焦虑的浪潮来袭"
+   },
+   "descripcion": {
+    "es": "Acompaña la ola sin pelear con ella, con respiración y anclaje.",
+    "en": "Ride the wave without fighting it, with breathing and grounding.",
+    "pt": "Acompanhe a onda sem lutar contra ela, com respiração e ancoragem.",
+    "fr": "Accompagne la vague sans lutter, avec la respiration et l’ancrage.",
+    "de": "Begleite die Welle, ohne gegen sie anzukämpfen – mit Atmung und Erdung.",
+    "it": "Accompagna l’onda senza combatterla, con respiro e radicamento.",
+    "ja": "呼吸とグラウンディングで、波と闘わずに寄り添う。",
+    "ko": "호흡과 그라운딩으로 파도와 싸우지 않고 함께해요.",
+    "zh": "用呼吸与扎根陪伴浪潮，而不是与它对抗。"
+   },
+   "duracionMin": 4,
+   "audio": {
+    "es": "guiadas/es/ola-ansiedad.m4a",
+    "en": "guiadas/en/ola-ansiedad.m4a",
+    "pt": "guiadas/pt/ola-ansiedad.m4a",
+    "fr": "guiadas/fr/ola-ansiedad.m4a",
+    "de": "guiadas/de/ola-ansiedad.m4a",
+    "it": "guiadas/it/ola-ansiedad.m4a"
+   },
+   "gratis": true,
+   "objetivos": [
+    "ansiedad"
+   ]
+  },
+  {
+   "id": "respiracion-478",
+   "tipo": "guiada",
+   "categoria": "dormir",
+   "titulo": {
+    "es": "Respiración 4-7-8 para dormir",
+    "en": "4-7-8 breathing for sleep",
+    "pt": "Respiração 4-7-8 para dormir",
+    "fr": "Respiration 4-7-8 pour dormir",
+    "de": "4-7-8-Atmung zum Einschlafen",
+    "it": "Respirazione 4-7-8 per dormire",
+    "ja": "眠りのための4-7-8呼吸",
+    "ko": "잠을 위한 4-7-8 호흡",
+    "zh": "助眠4-7-8呼吸法"
+   },
+   "descripcion": {
+    "es": "Una respiración sencilla para hacer ya acostado y dejar que llegue el sueño.",
+    "en": "A simple breathing practice to do in bed and let sleep arrive.",
+    "pt": "Uma respiração simples para fazer já deitado e deixar o sono chegar.",
+    "fr": "Une respiration simple à faire au lit pour laisser venir le sommeil.",
+    "de": "Eine einfache Atemübung im Bett, damit der Schlaf kommen kann.",
+    "it": "Una respirazione semplice da fare a letto per lasciar arrivare il sonno.",
+    "ja": "ベッドの中でできるシンプルな呼吸法。自然な眠りへ。",
+    "ko": "침대에 누워 하는 간단한 호흡으로 잠을 맞이하세요.",
+    "zh": "躺在床上就能做的简单呼吸，让睡意自然到来。"
+   },
+   "duracionMin": 5,
+   "audio": {
+    "es": "guiadas/es/respiracion-478.m4a",
+    "en": "guiadas/en/respiracion-478.m4a",
+    "pt": "guiadas/pt/respiracion-478.m4a",
+    "fr": "guiadas/fr/respiracion-478.m4a",
+    "de": "guiadas/de/respiracion-478.m4a",
+    "it": "guiadas/it/respiracion-478.m4a"
+   },
+   "gratis": false,
+   "objetivos": [
+    "dormir"
+   ]
+  },
+  {
+   "id": "soltar-preocupaciones",
+   "tipo": "guiada",
+   "categoria": "dormir",
+   "titulo": {
+    "es": "Suelta las preocupaciones antes de dormir",
+    "en": "Let go of worries before sleep",
+    "pt": "Solte as preocupações antes de dormir",
+    "fr": "Lâche tes soucis avant de dormir",
+    "de": "Sorgen loslassen vor dem Schlafen",
+    "it": "Lascia andare le preoccupazioni prima di dormire",
+    "ja": "眠る前に心配ごとを手放す",
+    "ko": "잠들기 전 걱정 내려놓기",
+    "zh": "睡前放下担忧"
+   },
+   "descripcion": {
+    "es": "Guarda los pendientes en una caja imaginaria y date permiso de descansar.",
+    "en": "Put your worries in an imaginary box and give yourself permission to rest.",
+    "pt": "Guarde as pendências numa caixa imaginária e permita-se descansar.",
+    "fr": "Range tes soucis dans une boîte imaginaire et autorise-toi à te reposer.",
+    "de": "Lege deine Sorgen in eine imaginäre Kiste und erlaube dir zu ruhen.",
+    "it": "Riponi i pensieri in una scatola immaginaria e concediti di riposare.",
+    "ja": "気がかりを想像の箱にしまって、休む許可を自分に。",
+    "ko": "걱정을 상상의 상자에 넣고 쉬어도 된다고 허락해요.",
+    "zh": "把烦恼放进想象中的盒子，允许自己好好休息。"
+   },
+   "duracionMin": 5,
+   "audio": {
+    "es": "guiadas/es/soltar-preocupaciones.m4a",
+    "en": "guiadas/en/soltar-preocupaciones.m4a",
+    "pt": "guiadas/pt/soltar-preocupaciones.m4a",
+    "fr": "guiadas/fr/soltar-preocupaciones.m4a",
+    "de": "guiadas/de/soltar-preocupaciones.m4a",
+    "it": "guiadas/it/soltar-preocupaciones.m4a"
+   },
+   "gratis": false,
+   "objetivos": [
+    "dormir",
+    "ansiedad"
+   ]
+  },
+  {
+   "id": "escaneo-corporal",
+   "tipo": "guiada",
+   "categoria": "cuerpo",
+   "titulo": {
+    "es": "Escaneo corporal para descansar",
+    "en": "Body scan to rest",
+    "pt": "Escaneamento corporal para descansar",
+    "fr": "Scan corporel pour se reposer",
+    "de": "Bodyscan zum Entspannen",
+    "it": "Scansione corporea per riposare",
+    "ja": "休息のためのボディスキャン",
+    "ko": "휴식을 위한 바디 스캔",
+    "zh": "放松身体扫描"
+   },
+   "descripcion": {
+    "es": "Recorre tu cuerpo con atención y suelta la tensión de los pies a la cabeza.",
+    "en": "Move your attention through your body and release tension from head to toe.",
+    "pt": "Percorra o corpo com atenção e solte a tensão dos pés à cabeça.",
+    "fr": "Parcours ton corps avec attention et relâche les tensions des pieds à la tête.",
+    "de": "Wandere achtsam durch deinen Körper und löse Spannung von Kopf bis Fuß.",
+    "it": "Percorri il corpo con attenzione e sciogli la tensione dalla testa ai piedi.",
+    "ja": "体に意識を向け、足先から頭まで緊張をほどきます。",
+    "ko": "몸 구석구석에 주의를 기울이며 발끝부터 머리까지 긴장을 풀어요.",
+    "zh": "带着觉察扫描全身，从脚到头释放紧绷。"
+   },
+   "duracionMin": 5,
+   "audio": {
+    "es": "guiadas/es/escaneo-corporal.m4a",
+    "en": "guiadas/en/escaneo-corporal.m4a",
+    "pt": "guiadas/pt/escaneo-corporal.m4a",
+    "fr": "guiadas/fr/escaneo-corporal.m4a",
+    "de": "guiadas/de/escaneo-corporal.m4a",
+    "it": "guiadas/it/escaneo-corporal.m4a"
+   },
+   "gratis": false,
+   "objetivos": [
+    "dormir",
+    "estres"
+   ]
+  },
+  {
+   "id": "relajacion-muscular",
+   "tipo": "guiada",
+   "categoria": "cuerpo",
+   "titulo": {
+    "es": "Relajación muscular progresiva",
+    "en": "Progressive muscle relaxation",
+    "pt": "Relaxamento muscular progressivo",
+    "fr": "Relaxation musculaire progressive",
+    "de": "Progressive Muskelentspannung",
+    "it": "Rilassamento muscolare progressivo",
+    "ja": "漸進的筋弛緩法",
+    "ko": "점진적 근육 이완",
+    "zh": "渐进式肌肉放松"
+   },
+   "descripcion": {
+    "es": "Tensa y suelta cada parte del cuerpo para sentir un descanso profundo.",
+    "en": "Tense and release each part of your body to feel deep rest.",
+    "pt": "Contraia e solte cada parte do corpo para sentir um descanso profundo.",
+    "fr": "Contracte puis relâche chaque partie du corps pour un repos profond.",
+    "de": "Spanne jede Körperpartie an und lass los, für tiefe Entspannung.",
+    "it": "Contrai e rilascia ogni parte del corpo per un riposo profondo.",
+    "ja": "体の各部位を緊張させてゆるめ、深いリラックスへ。",
+    "ko": "몸의 각 부위를 긴장시켰다가 풀어 깊은 휴식을 느껴요.",
+    "zh": "逐一收紧并放松身体各部位，感受深度休息。"
+   },
+   "duracionMin": 4,
+   "audio": {
+    "es": "guiadas/es/relajacion-muscular.m4a",
+    "en": "guiadas/en/relajacion-muscular.m4a",
+    "pt": "guiadas/pt/relajacion-muscular.m4a",
+    "fr": "guiadas/fr/relajacion-muscular.m4a",
+    "de": "guiadas/de/relajacion-muscular.m4a",
+    "it": "guiadas/it/relajacion-muscular.m4a"
+   },
+   "gratis": false,
+   "objetivos": [
+    "estres",
+    "dormir"
+   ]
+  },
+  {
+   "id": "pausa-trabajo",
+   "tipo": "guiada",
+   "categoria": "estres",
+   "titulo": {
+    "es": "Pausa de calma en el trabajo",
+    "en": "A calm break at work",
+    "pt": "Pausa de calma no trabalho",
+    "fr": "Pause calme au travail",
+    "de": "Ruhepause bei der Arbeit",
+    "it": "Pausa di calma al lavoro",
+    "ja": "仕事中の穏やかな休憩",
+    "ko": "일하다가 잠깐, 평온한 쉼",
+    "zh": "工作中的平静小憩"
+   },
+   "descripcion": {
+    "es": "Unos minutos frente al escritorio para soltar el estrés y volver con foco.",
+    "en": "A few minutes at your desk to release stress and come back focused.",
+    "pt": "Alguns minutos na mesa para soltar o estresse e voltar com foco.",
+    "fr": "Quelques minutes au bureau pour relâcher le stress et revenir concentré.",
+    "de": "Ein paar Minuten am Schreibtisch, um Stress abzubauen und fokussiert weiterzumachen.",
+    "it": "Pochi minuti alla scrivania per lasciar andare lo stress e tornare concentrato.",
+    "ja": "デスクで数分、ストレスを手放して集中を取り戻す。",
+    "ko": "책상 앞에서 몇 분, 스트레스를 풀고 다시 집중해요.",
+    "zh": "在办公桌前几分钟，释放压力，重新专注。"
+   },
+   "duracionMin": 3,
+   "audio": {
+    "es": "guiadas/es/pausa-trabajo.m4a",
+    "en": "guiadas/en/pausa-trabajo.m4a",
+    "pt": "guiadas/pt/pausa-trabajo.m4a",
+    "fr": "guiadas/fr/pausa-trabajo.m4a",
+    "de": "guiadas/de/pausa-trabajo.m4a",
+    "it": "guiadas/it/pausa-trabajo.m4a"
+   },
+   "gratis": false,
+   "objetivos": [
+    "estres",
+    "enfoque"
+   ]
+  },
+  {
+   "id": "mente-clara",
+   "tipo": "guiada",
+   "categoria": "meditacion",
+   "titulo": {
+    "es": "Mente clara para concentrarte",
+    "en": "A clear mind to focus",
+    "pt": "Mente clara para se concentrar",
+    "fr": "Un esprit clair pour se concentrer",
+    "de": "Klarer Kopf zum Konzentrieren",
+    "it": "Mente chiara per concentrarti",
+    "ja": "集中するためのクリアな心",
+    "ko": "집중을 위한 맑은 마음",
+    "zh": "清晰头脑，专注当下"
+   },
+   "descripcion": {
+    "es": "Junta tu atención en un solo lugar antes de estudiar o trabajar.",
+    "en": "Gather your attention in one place before studying or working.",
+    "pt": "Reúna sua atenção em um só lugar antes de estudar ou trabalhar.",
+    "fr": "Rassemble ton attention avant d’étudier ou de travailler.",
+    "de": "Sammle deine Aufmerksamkeit, bevor du lernst oder arbeitest.",
+    "it": "Raccogli l’attenzione prima di studiare o lavorare.",
+    "ja": "勉強や仕事の前に、意識を一つにまとめます。",
+    "ko": "공부나 일을 시작하기 전에 주의를 한곳에 모아요.",
+    "zh": "学习或工作前，把注意力集中到一处。"
+   },
+   "duracionMin": 3,
+   "audio": {
+    "es": "guiadas/es/mente-clara.m4a",
+    "en": "guiadas/en/mente-clara.m4a",
+    "pt": "guiadas/pt/mente-clara.m4a",
+    "fr": "guiadas/fr/mente-clara.m4a",
+    "de": "guiadas/de/mente-clara.m4a",
+    "it": "guiadas/it/mente-clara.m4a"
+   },
+   "gratis": false,
+   "objetivos": [
+    "enfoque"
+   ]
+  },
+  {
+   "id": "gratitud-noche",
+   "tipo": "guiada",
+   "categoria": "meditacion",
+   "titulo": {
+    "es": "Gratitud antes de dormir",
+    "en": "Gratitude before sleep",
+    "pt": "Gratidão antes de dormir",
+    "fr": "Gratitude avant de dormir",
+    "de": "Dankbarkeit vor dem Schlafen",
+    "it": "Gratitudine prima di dormire",
+    "ja": "眠る前の感謝",
+    "ko": "잠들기 전 감사",
+    "zh": "睡前感恩"
+   },
+   "descripcion": {
+    "es": "Cierra el día encontrando lo que estuvo bien, por pequeño que sea.",
+    "en": "End your day by finding what went well, however small.",
+    "pt": "Feche o dia encontrando o que foi bom, por menor que seja.",
+    "fr": "Termine ta journée en retrouvant ce qui s’est bien passé, même petit.",
+    "de": "Beende den Tag, indem du findest, was gut war – auch Kleines.",
+    "it": "Chiudi la giornata trovando ciò che è andato bene, anche se piccolo.",
+    "ja": "どんなに小さくても、良かったことを見つけて一日を締めくくる。",
+    "ko": "아무리 작아도 좋았던 일을 찾으며 하루를 마무리해요.",
+    "zh": "找到今天美好的小事，温柔地结束这一天。"
+   },
+   "duracionMin": 4,
+   "audio": {
+    "es": "guiadas/es/gratitud-noche.m4a",
+    "en": "guiadas/en/gratitud-noche.m4a",
+    "pt": "guiadas/pt/gratitud-noche.m4a",
+    "fr": "guiadas/fr/gratitud-noche.m4a",
+    "de": "guiadas/de/gratitud-noche.m4a",
+    "it": "guiadas/it/gratitud-noche.m4a"
+   },
+   "gratis": false,
+   "objetivos": [
+    "dormir",
+    "estres"
+   ]
+  },
+  {
+   "id": "amabilidad",
+   "tipo": "guiada",
+   "categoria": "meditacion",
+   "titulo": {
+    "es": "Háblate con amabilidad",
+    "en": "Speak to yourself with kindness",
+    "pt": "Fale consigo com gentileza",
+    "fr": "Parle-toi avec bienveillance",
+    "de": "Sprich freundlich mit dir",
+    "it": "Parlati con gentilezza",
+    "ja": "自分にやさしく語りかける",
+    "ko": "나에게 다정하게 말하기",
+    "zh": "温柔地对自己说话"
+   },
+   "descripcion": {
+    "es": "Para los días en que te exiges demasiado: trátate como a alguien que quieres.",
+    "en": "For days when you are too hard on yourself: treat yourself like someone you love.",
+    "pt": "Para os dias em que você se cobra demais: trate-se como alguém que ama.",
+    "fr": "Pour les jours où tu es trop dur avec toi : traite-toi comme quelqu’un que tu aimes.",
+    "de": "Für Tage, an denen du zu streng mit dir bist: Behandle dich wie jemanden, den du liebst.",
+    "it": "Per i giorni in cui sei troppo severo con te: trattati come qualcuno che ami.",
+    "ja": "自分に厳しすぎる日に。大切な人のように自分を扱う。",
+    "ko": "스스로에게 너무 엄격한 날, 사랑하는 사람처럼 나를 대해요.",
+    "zh": "在对自己太苛刻的日子里，像对待所爱之人一样对待自己。"
+   },
+   "duracionMin": 4,
+   "audio": {
+    "es": "guiadas/es/amabilidad.m4a",
+    "en": "guiadas/en/amabilidad.m4a",
+    "pt": "guiadas/pt/amabilidad.m4a",
+    "fr": "guiadas/fr/amabilidad.m4a",
+    "de": "guiadas/de/amabilidad.m4a",
+    "it": "guiadas/it/amabilidad.m4a"
+   },
+   "gratis": false,
+   "objetivos": [
+    "estres",
+    "ansiedad"
+   ]
+  },
+  {
+   "id": "despertar-calma",
+   "tipo": "guiada",
+   "categoria": "meditacion",
+   "titulo": {
+    "es": "Empieza el día con calma",
+    "en": "Start your day calmly",
+    "pt": "Comece o dia com calma",
+    "fr": "Commence ta journée en douceur",
+    "de": "Starte ruhig in den Tag",
+    "it": "Inizia la giornata con calma",
+    "ja": "穏やかに一日を始める",
+    "ko": "차분하게 하루 시작하기",
+    "zh": "平静地开始新的一天"
+   },
+   "descripcion": {
+    "es": "Unos minutos al despertar para elegir con qué intención vivir tu día.",
+    "en": "A few minutes after waking to choose the intention for your day.",
+    "pt": "Alguns minutos ao acordar para escolher a intenção do seu dia.",
+    "fr": "Quelques minutes au réveil pour choisir l’intention de ta journée.",
+    "de": "Ein paar Minuten nach dem Aufwachen, um eine Absicht für den Tag zu wählen.",
+    "it": "Pochi minuti al risveglio per scegliere l’intenzione della giornata.",
+    "ja": "目覚めて数分、今日の意図を決めましょう。",
+    "ko": "눈뜬 뒤 몇 분, 오늘의 마음가짐을 정해요.",
+    "zh": "醒来后几分钟，为今天选择一个心意。"
+   },
+   "duracionMin": 3,
+   "audio": {
+    "es": "guiadas/es/despertar-calma.m4a",
+    "en": "guiadas/en/despertar-calma.m4a",
+    "pt": "guiadas/pt/despertar-calma.m4a",
+    "fr": "guiadas/fr/despertar-calma.m4a",
+    "de": "guiadas/de/despertar-calma.m4a",
+    "it": "guiadas/it/despertar-calma.m4a"
+   },
+   "gratis": false,
+   "objetivos": [
+    "enfoque",
+    "estres"
+   ]
+  },
+  {
+   "id": "faro-bahia",
+   "tipo": "historia",
+   "categoria": "dormir",
+   "titulo": {
+    "es": "El faro de la bahía serena",
+    "en": "The lighthouse in the quiet bay",
+    "pt": "O farol da baía serena",
+    "fr": "Le phare de la baie paisible",
+    "de": "Der Leuchtturm in der stillen Bucht",
+    "it": "Il faro della baia serena",
+    "ja": "静かな入り江の灯台",
+    "ko": "고요한 만의 등대",
+    "zh": "宁静海湾的灯塔"
+   },
+   "descripcion": {
+    "es": "Tomás enciende la luz del faro mientras las olas mecen la noche.",
+    "en": "Tomás lights the lighthouse while the waves rock the night.",
+    "pt": "Tomás acende a luz do farol enquanto as ondas embalam a noite.",
+    "fr": "Tomás allume le phare pendant que les vagues bercent la nuit.",
+    "de": "Tomás entzündet das Leuchtfeuer, während die Wellen die Nacht wiegen.",
+    "it": "Tomás accende il faro mentre le onde cullano la notte.",
+    "ja": "波が夜をゆらす中、トマスは灯台に明かりをともす。",
+    "ko": "파도가 밤을 흔드는 동안 토마스는 등대에 불을 밝혀요.",
+    "zh": "海浪轻摇夜色，托马斯点亮了灯塔。"
+   },
+   "duracionMin": 7,
+   "audio": {
+    "es": "guiadas/es/faro-bahia.m4a",
+    "en": "guiadas/en/faro-bahia.m4a",
+    "pt": "guiadas/pt/faro-bahia.m4a",
+    "fr": "guiadas/fr/faro-bahia.m4a",
+    "de": "guiadas/de/faro-bahia.m4a",
+    "it": "guiadas/it/faro-bahia.m4a"
+   },
+   "gratis": true,
+   "objetivos": [
+    "dormir"
+   ]
+  },
+  {
+   "id": "tren-noche",
+   "tipo": "historia",
+   "categoria": "dormir",
+   "titulo": {
+    "es": "El tren de la noche lenta",
+    "en": "The slow night train",
+    "pt": "O trem da noite lenta",
+    "fr": "Le train de la nuit lente",
+    "de": "Der langsame Nachtzug",
+    "it": "Il treno della notte lenta",
+    "ja": "ゆっくり走る夜汽車",
+    "ko": "느린 밤기차",
+    "zh": "缓缓的夜行列车"
+   },
+   "descripcion": {
+    "es": "Un viaje tibio por el campo, mecido por el ritmo del tren.",
+    "en": "A warm journey through the countryside, rocked by the rhythm of the train.",
+    "pt": "Uma viagem aconchegante pelo campo, embalada pelo ritmo do trem.",
+    "fr": "Un voyage douillet à la campagne, bercé par le rythme du train.",
+    "de": "Eine gemütliche Reise über das Land, gewiegt vom Rhythmus des Zuges.",
+    "it": "Un viaggio tiepido in campagna, cullato dal ritmo del treno.",
+    "ja": "列車のリズムにゆられる、あたたかな田舎の旅。",
+    "ko": "기차의 리듬에 흔들리며 떠나는 포근한 시골 여행.",
+    "zh": "随着列车的节奏，在乡间温暖地旅行。"
+   },
+   "duracionMin": 6,
+   "audio": {
+    "es": "guiadas/es/tren-noche.m4a",
+    "en": "guiadas/en/tren-noche.m4a",
+    "pt": "guiadas/pt/tren-noche.m4a",
+    "fr": "guiadas/fr/tren-noche.m4a",
+    "de": "guiadas/de/tren-noche.m4a",
+    "it": "guiadas/it/tren-noche.m4a"
+   },
+   "gratis": false,
+   "objetivos": [
+    "dormir"
+   ]
+  },
+  {
+   "id": "cabana-lluvia",
+   "tipo": "historia",
+   "categoria": "dormir",
+   "titulo": {
+    "es": "La cabaña bajo la lluvia",
+    "en": "The cabin in the rain",
+    "pt": "A cabana sob a chuva",
+    "fr": "La cabane sous la pluie",
+    "de": "Die Hütte im Regen",
+    "it": "La baita sotto la pioggia",
+    "ja": "雨の中の山小屋",
+    "ko": "빗속의 오두막",
+    "zh": "雨中的小木屋"
+   },
+   "descripcion": {
+    "es": "Fuego, lluvia en el techo y un gato que ronronea en el bosque.",
+    "en": "A fire, rain on the roof and a purring cat in the forest.",
+    "pt": "Fogo, chuva no telhado e um gato ronronando na floresta.",
+    "fr": "Un feu, la pluie sur le toit et un chat qui ronronne dans la forêt.",
+    "de": "Ein Kaminfeuer, Regen auf dem Dach und eine schnurrende Katze im Wald.",
+    "it": "Il fuoco, la pioggia sul tetto e un gatto che fa le fusa nel bosco.",
+    "ja": "暖炉の火、屋根の雨音、森で喉を鳴らす猫。",
+    "ko": "벽난로 불꽃, 지붕 위 빗소리, 숲속에서 가르랑대는 고양이.",
+    "zh": "炉火、屋顶的雨声，和林中呼噜的小猫。"
+   },
+   "duracionMin": 5,
+   "audio": {
+    "es": "guiadas/es/cabana-lluvia.m4a",
+    "en": "guiadas/en/cabana-lluvia.m4a",
+    "pt": "guiadas/pt/cabana-lluvia.m4a",
+    "fr": "guiadas/fr/cabana-lluvia.m4a",
+    "de": "guiadas/de/cabana-lluvia.m4a",
+    "it": "guiadas/it/cabana-lluvia.m4a"
+   },
+   "gratis": false,
+   "objetivos": [
+    "dormir"
+   ]
+  },
+  {
+   "id": "jardin-luna",
+   "tipo": "historia",
+   "categoria": "dormir",
+   "titulo": {
+    "es": "El jardín de la luna",
+    "en": "The moon garden",
+    "pt": "O jardim da lua",
+    "fr": "Le jardin de la lune",
+    "de": "Der Mondgarten",
+    "it": "Il giardino della luna",
+    "ja": "月の庭",
+    "ko": "달의 정원",
+    "zh": "月光花园"
+   },
+   "descripcion": {
+    "es": "Un jardín que florece de noche, con luciérnagas y una fuente que canta.",
+    "en": "A garden that blooms at night, with fireflies and a singing fountain.",
+    "pt": "Um jardim que floresce à noite, com vaga-lumes e uma fonte que canta.",
+    "fr": "Un jardin qui fleurit la nuit, avec des lucioles et une fontaine qui chante.",
+    "de": "Ein Garten, der nachts blüht, mit Glühwürmchen und einem singenden Brunnen.",
+    "it": "Un giardino che fiorisce di notte, con lucciole e una fontana che canta.",
+    "ja": "ホタルと歌う泉のある、夜に咲く庭。",
+    "ko": "반딧불이와 노래하는 분수가 있는, 밤에 피는 정원.",
+    "zh": "夜晚绽放的花园，有萤火虫和歌唱的泉水。"
+   },
+   "duracionMin": 5,
+   "audio": {
+    "es": "guiadas/es/jardin-luna.m4a",
+    "en": "guiadas/en/jardin-luna.m4a",
+    "pt": "guiadas/pt/jardin-luna.m4a",
+    "fr": "guiadas/fr/jardin-luna.m4a",
+    "de": "guiadas/de/jardin-luna.m4a",
+    "it": "guiadas/it/jardin-luna.m4a"
+   },
+   "gratis": false,
+   "objetivos": [
+    "dormir"
+   ]
+  },
+  {
+   "id": "osito-estrellas",
+   "tipo": "historia-ninos",
+   "categoria": "ninos",
+   "titulo": {
+    "es": "El osito que contaba estrellas",
+    "en": "The little bear who counted stars",
+    "pt": "O ursinho que contava estrelas",
+    "fr": "Le petit ours qui comptait les étoiles",
+    "de": "Der kleine Bär, der Sterne zählte",
+    "it": "L’orsetto che contava le stelle",
+    "ja": "星をかぞえたこぐま",
+    "ko": "별을 세던 아기곰",
+    "zh": "数星星的小熊"
+   },
+   "descripcion": {
+    "es": "Para niños: Tobi aprende a dormirse respirando con cada estrella.",
+    "en": "For kids: Tobi learns to fall asleep breathing with each star.",
+    "pt": "Para crianças: Tobi aprende a dormir respirando com cada estrela.",
+    "fr": "Pour les enfants : Tobi apprend à s’endormir en respirant avec chaque étoile.",
+    "de": "Für Kinder: Tobi lernt einzuschlafen, indem er mit jedem Stern atmet.",
+    "it": "Per bambini: Tobi impara ad addormentarsi respirando con ogni stella.",
+    "ja": "子ども向け：トビは星ごとに呼吸して眠ることを学びます。",
+    "ko": "어린이용: 토비는 별마다 숨을 쉬며 잠드는 법을 배워요.",
+    "zh": "儿童故事：小熊托比学会随着每颗星星呼吸入睡。"
+   },
+   "duracionMin": 5,
+   "audio": {
+    "es": "guiadas/es/osito-estrellas.m4a",
+    "en": "guiadas/en/osito-estrellas.m4a",
+    "pt": "guiadas/pt/osito-estrellas.m4a",
+    "fr": "guiadas/fr/osito-estrellas.m4a",
+    "de": "guiadas/de/osito-estrellas.m4a",
+    "it": "guiadas/it/osito-estrellas.m4a"
+   },
+   "gratis": true,
+   "objetivos": [
+    "dormir"
+   ]
+  },
+  {
+   "id": "ballena-nanas",
+   "tipo": "historia-ninos",
+   "categoria": "ninos",
+   "titulo": {
+    "es": "La ballena que cantaba nanas",
+    "en": "The whale who sang lullabies",
+    "pt": "A baleia que cantava canções de ninar",
+    "fr": "La baleine qui chantait des berceuses",
+    "de": "Der Wal, der Schlaflieder sang",
+    "it": "La balena che cantava ninne nanne",
+    "ja": "子守唄をうたうクジラ",
+    "ko": "자장가를 부르던 고래",
+    "zh": "唱摇篮曲的鲸鱼"
+   },
+   "descripcion": {
+    "es": "Para niños: Luna canta en el fondo del mar y todos se duermen.",
+    "en": "For kids: Luna sings at the bottom of the sea and everyone falls asleep.",
+    "pt": "Para crianças: Luna canta no fundo do mar e todos adormecem.",
+    "fr": "Pour les enfants : Luna chante au fond de la mer et tout le monde s’endort.",
+    "de": "Für Kinder: Luna singt auf dem Meeresgrund und alle schlafen ein.",
+    "it": "Per bambini: Luna canta in fondo al mare e tutti si addormentano.",
+    "ja": "子ども向け：海の底でルナが歌い、みんな眠りにつきます。",
+    "ko": "어린이용: 바다 깊은 곳에서 루나가 노래하면 모두 잠들어요.",
+    "zh": "儿童故事：鲸鱼露娜在海底歌唱，大家都睡着了。"
+   },
+   "duracionMin": 5,
+   "audio": {
+    "es": "guiadas/es/ballena-nanas.m4a",
+    "en": "guiadas/en/ballena-nanas.m4a",
+    "pt": "guiadas/pt/ballena-nanas.m4a",
+    "fr": "guiadas/fr/ballena-nanas.m4a",
+    "de": "guiadas/de/ballena-nanas.m4a",
+    "it": "guiadas/it/ballena-nanas.m4a"
+   },
+   "gratis": false,
+   "objetivos": [
+    "dormir"
+   ]
   }
  ],
- "programas": []
+ "programas": [
+  {
+   "id": "dormir-7",
+   "objetivo": "dormir",
+   "titulo": {
+    "es": "7 días para dormir mejor",
+    "en": "7 days to sleep better",
+    "pt": "7 dias para dormir melhor",
+    "fr": "7 jours pour mieux dormir",
+    "de": "7 Tage für besseren Schlaf",
+    "it": "7 giorni per dormire meglio",
+    "ja": "よく眠るための7日間",
+    "ko": "더 잘 자기 위한 7일",
+    "zh": "7天睡得更好"
+   },
+   "descripcion": {
+    "es": "Una semana de prácticas guiadas y pequeños hábitos para preparar tu cuerpo y tu mente para el descanso.",
+    "en": "A week of guided practices and small habits to prepare your body and mind for rest.",
+    "pt": "Uma semana de práticas guiadas e pequenos hábitos para preparar corpo e mente para o descanso.",
+    "fr": "Une semaine de pratiques guidées et de petites habitudes pour préparer ton corps et ton esprit au repos.",
+    "de": "Eine Woche mit geführten Übungen und kleinen Gewohnheiten, die Körper und Geist auf Erholung vorbereiten.",
+    "it": "Una settimana di pratiche guidate e piccole abitudini per preparare corpo e mente al riposo.",
+    "ja": "ガイド付きの練習と小さな習慣で、心と体を休息に向けて整える1週間。",
+    "ko": "가이드 연습과 작은 습관으로 몸과 마음을 휴식에 맞춰 준비하는 일주일.",
+    "zh": "一周的引导练习与小习惯，让身心为休息做好准备。"
+   },
+   "dias": [
+    {
+     "dia": 1,
+     "sesion": "respira-soltar-dia",
+     "actividad": {
+      "es": "Apaga las pantallas 30 minutos antes de acostarte.",
+      "en": "Turn off screens 30 minutes before bed.",
+      "pt": "Desligue as telas 30 minutos antes de deitar.",
+      "fr": "Éteins les écrans 30 minutes avant de te coucher.",
+      "de": "Schalte Bildschirme 30 Minuten vor dem Schlafengehen aus.",
+      "it": "Spegni gli schermi 30 minuti prima di andare a letto.",
+      "ja": "寝る30分前に画面を消しましょう。",
+      "ko": "잠들기 30분 전에 화면을 꺼 두세요.",
+      "zh": "睡前30分钟关掉所有屏幕。"
+     }
+    },
+    {
+     "dia": 2,
+     "sesion": "respiracion-478",
+     "actividad": {
+      "es": "Acuéstate y levántate a la misma hora toda la semana.",
+      "en": "Go to bed and wake up at the same time all week.",
+      "pt": "Deite-se e acorde no mesmo horário a semana toda.",
+      "fr": "Couche-toi et lève-toi à la même heure toute la semaine.",
+      "de": "Geh die ganze Woche zur gleichen Zeit ins Bett und steh zur gleichen Zeit auf.",
+      "it": "Vai a letto e alzati alla stessa ora per tutta la settimana.",
+      "ja": "一週間、同じ時間に寝て同じ時間に起きましょう。",
+      "ko": "일주일 동안 같은 시간에 자고 같은 시간에 일어나세요.",
+      "zh": "这一周每天同一时间睡觉、同一时间起床。"
+     }
+    },
+    {
+     "dia": 3,
+     "sesion": "escaneo-corporal",
+     "actividad": {
+      "es": "Baja la intensidad de las luces una hora antes de dormir.",
+      "en": "Dim the lights one hour before sleep.",
+      "pt": "Diminua as luzes uma hora antes de dormir.",
+      "fr": "Baisse la lumière une heure avant de dormir.",
+      "de": "Dimme das Licht eine Stunde vor dem Schlafen.",
+      "it": "Abbassa le luci un’ora prima di dormire.",
+      "ja": "寝る1時間前から照明を暗くしましょう。",
+      "ko": "잠들기 한 시간 전부터 조명을 낮추세요.",
+      "zh": "睡前一小时把灯光调暗。"
+     }
+    },
+    {
+     "dia": 4,
+     "sesion": "soltar-preocupaciones",
+     "actividad": {
+      "es": "Antes de acostarte, escribe tres pendientes para mañana.",
+      "en": "Before bed, write down three tasks for tomorrow.",
+      "pt": "Antes de deitar, escreva três pendências para amanhã.",
+      "fr": "Avant de te coucher, note trois tâches pour demain.",
+      "de": "Schreib vor dem Schlafengehen drei Aufgaben für morgen auf.",
+      "it": "Prima di dormire, scrivi tre cose da fare domani.",
+      "ja": "寝る前に、明日のやることを3つ書き出しましょう。",
+      "ko": "자기 전에 내일 할 일 세 가지를 적어 보세요.",
+      "zh": "睡前写下明天要做的三件事。"
+     }
+    },
+    {
+     "dia": 5,
+     "sesion": "relajacion-muscular",
+     "actividad": {
+      "es": "Evita el café y las bebidas con cafeína después de las 2 de la tarde.",
+      "en": "Avoid coffee and caffeinated drinks after 2 p.m.",
+      "pt": "Evite café e bebidas com cafeína depois das 14h.",
+      "fr": "Évite le café et les boissons caféinées après 14 h.",
+      "de": "Verzichte nach 14 Uhr auf Kaffee und koffeinhaltige Getränke.",
+      "it": "Evita caffè e bevande con caffeina dopo le 14.",
+      "ja": "午後2時以降はコーヒーなどカフェイン飲料を控えましょう。",
+      "ko": "오후 2시 이후에는 커피와 카페인 음료를 피하세요.",
+      "zh": "下午两点后避免咖啡和含咖啡因的饮料。"
+     }
+    },
+    {
+     "dia": 6,
+     "sesion": "gratitud-noche",
+     "actividad": {
+      "es": "Escribe tres cosas buenas que pasaron hoy, por pequeñas que sean.",
+      "en": "Write down three good things that happened today, however small.",
+      "pt": "Escreva três coisas boas que aconteceram hoje, por menores que sejam.",
+      "fr": "Écris trois bonnes choses arrivées aujourd’hui, même petites.",
+      "de": "Schreib drei gute Dinge auf, die heute passiert sind – auch kleine.",
+      "it": "Scrivi tre cose belle successe oggi, anche piccole.",
+      "ja": "今日あった良いことを、小さくても3つ書きましょう。",
+      "ko": "오늘 있었던 좋은 일 세 가지를 작아도 적어 보세요.",
+      "zh": "写下今天发生的三件好事，再小也可以。"
+     }
+    },
+    {
+     "dia": 7,
+     "sesion": "faro-bahia",
+     "actividad": {
+      "es": "Elige tu ritual favorito de la semana y conviértelo en hábito.",
+      "en": "Pick your favorite ritual of the week and make it a habit.",
+      "pt": "Escolha seu ritual favorito da semana e transforme-o em hábito.",
+      "fr": "Choisis ton rituel préféré de la semaine et fais-en une habitude.",
+      "de": "Wähle dein liebstes Ritual der Woche und mach es zur Gewohnheit.",
+      "it": "Scegli il tuo rituale preferito della settimana e trasformalo in abitudine.",
+      "ja": "今週いちばん良かった習慣を選んで、続けていきましょう。",
+      "ko": "이번 주 가장 좋았던 의식을 골라 습관으로 만들어 보세요.",
+      "zh": "选出本周你最喜欢的小仪式，把它变成习惯。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "estres-7",
+   "objetivo": "estres",
+   "titulo": {
+    "es": "7 días para bajar el estrés",
+    "en": "7 days to lower stress",
+    "pt": "7 dias para reduzir o estresse",
+    "fr": "7 jours pour réduire le stress",
+    "de": "7 Tage gegen Stress",
+    "it": "7 giorni per ridurre lo stress",
+    "ja": "ストレスを和らげる7日間",
+    "ko": "스트레스를 낮추는 7일",
+    "zh": "7天缓解压力"
+   },
+   "descripcion": {
+    "es": "Siete días de pausas guiadas y hábitos simples para recuperar la calma en medio de la rutina.",
+    "en": "Seven days of guided breaks and simple habits to find calm in the middle of your routine.",
+    "pt": "Sete dias de pausas guiadas e hábitos simples para recuperar a calma no meio da rotina.",
+    "fr": "Sept jours de pauses guidées et d’habitudes simples pour retrouver le calme au quotidien.",
+    "de": "Sieben Tage mit geführten Pausen und einfachen Gewohnheiten für mehr Ruhe im Alltag.",
+    "it": "Sette giorni di pause guidate e abitudini semplici per ritrovare la calma nella routine.",
+    "ja": "ガイド付きの休憩とシンプルな習慣で、日常の中に穏やかさを取り戻す7日間。",
+    "ko": "가이드 휴식과 간단한 습관으로 일상 속 평온을 되찾는 7일.",
+    "zh": "七天的引导休息与简单习惯，在日常中找回平静。"
+   },
+   "dias": [
+    {
+     "dia": 1,
+     "sesion": "calma-rapida",
+     "actividad": {
+      "es": "Pon tres alarmas hoy para hacer una pausa de un minuto respirando.",
+      "en": "Set three alarms today for a one-minute breathing break.",
+      "pt": "Coloque três alarmes hoje para uma pausa de um minuto respirando.",
+      "fr": "Mets trois alarmes aujourd’hui pour une pause respiration d’une minute.",
+      "de": "Stell dir heute drei Wecker für eine einminütige Atempause.",
+      "it": "Imposta tre sveglie oggi per una pausa di un minuto respirando.",
+      "ja": "今日は3回アラームをかけて、1分間の呼吸休憩をとりましょう。",
+      "ko": "오늘 세 번 알람을 맞춰 1분 동안 호흡하며 쉬어 보세요.",
+      "zh": "今天设三个闹钟，每次停下来呼吸一分钟。"
+     }
+    },
+    {
+     "dia": 2,
+     "sesion": "pausa-trabajo",
+     "actividad": {
+      "es": "Sal a caminar 10 minutos sin el celular en la mano.",
+      "en": "Take a 10-minute walk without your phone in your hand.",
+      "pt": "Saia para caminhar 10 minutos sem o celular na mão.",
+      "fr": "Va marcher 10 minutes sans ton téléphone à la main.",
+      "de": "Geh 10 Minuten spazieren, ohne das Handy in der Hand.",
+      "it": "Fai una passeggiata di 10 minuti senza il telefono in mano.",
+      "ja": "スマホを持たずに10分間散歩しましょう。",
+      "ko": "휴대폰 없이 10분 동안 걸어 보세요.",
+      "zh": "不拿手机，出去走10分钟。"
+     }
+    },
+    {
+     "dia": 3,
+     "sesion": "mente-clara",
+     "actividad": {
+      "es": "Elige solo una tarea importante para hoy y termínala primero.",
+      "en": "Choose just one important task for today and finish it first.",
+      "pt": "Escolha só uma tarefa importante para hoje e termine-a primeiro.",
+      "fr": "Choisis une seule tâche importante pour aujourd’hui et termine-la en premier.",
+      "de": "Wähle nur eine wichtige Aufgabe für heute und erledige sie zuerst.",
+      "it": "Scegli un solo compito importante per oggi e finiscilo per primo.",
+      "ja": "今日は大切なタスクを1つだけ選び、最初に終わらせましょう。",
+      "ko": "오늘 중요한 일 하나만 골라 먼저 끝내 보세요.",
+      "zh": "今天只选一件重要的事，先把它完成。"
+     }
+    },
+    {
+     "dia": 4,
+     "sesion": "amabilidad",
+     "actividad": {
+      "es": "Cuando te equivoques hoy, háblate como le hablarías a un amigo.",
+      "en": "When you make a mistake today, talk to yourself as you would to a friend.",
+      "pt": "Quando errar hoje, fale consigo como falaria com um amigo.",
+      "fr": "Quand tu te trompes aujourd’hui, parle-toi comme à un ami.",
+      "de": "Wenn dir heute ein Fehler passiert, sprich mit dir wie mit einem Freund.",
+      "it": "Quando sbagli oggi, parlati come parleresti a un amico.",
+      "ja": "今日失敗したら、友だちに話すように自分に話しかけましょう。",
+      "ko": "오늘 실수하면 친구에게 말하듯 나에게 말해 보세요.",
+      "zh": "今天犯错时，像对朋友那样对自己说话。"
+     }
+    },
+    {
+     "dia": 5,
+     "sesion": "relajacion-muscular",
+     "actividad": {
+      "es": "Toma agua y estira el cuello y los hombros cada dos horas.",
+      "en": "Drink water and stretch your neck and shoulders every two hours.",
+      "pt": "Beba água e alongue o pescoço e os ombros a cada duas horas.",
+      "fr": "Bois de l’eau et étire ton cou et tes épaules toutes les deux heures.",
+      "de": "Trink Wasser und dehne Nacken und Schultern alle zwei Stunden.",
+      "it": "Bevi acqua e allunga collo e spalle ogni due ore.",
+      "ja": "2時間ごとに水を飲み、首と肩をストレッチしましょう。",
+      "ko": "두 시간마다 물을 마시고 목과 어깨를 스트레칭하세요.",
+      "zh": "每两小时喝水，伸展一下脖子和肩膀。"
+     }
+    },
+    {
+     "dia": 6,
+     "sesion": "ola-ansiedad",
+     "actividad": {
+      "es": "Escribe qué situaciones te estresan más y una cosa pequeña que puedes cambiar.",
+      "en": "Write down what stresses you most and one small thing you can change.",
+      "pt": "Escreva o que mais te estressa e uma coisa pequena que você pode mudar.",
+      "fr": "Écris ce qui te stresse le plus et une petite chose que tu peux changer.",
+      "de": "Schreib auf, was dich am meisten stresst, und eine kleine Sache, die du ändern kannst.",
+      "it": "Scrivi cosa ti stressa di più e una piccola cosa che puoi cambiare.",
+      "ja": "いちばんストレスになることと、変えられる小さなことを1つ書きましょう。",
+      "ko": "가장 스트레스를 주는 일과 바꿀 수 있는 작은 한 가지를 적어 보세요.",
+      "zh": "写下最让你有压力的事，以及一件你能改变的小事。"
+     }
+    },
+    {
+     "dia": 7,
+     "sesion": "despertar-calma",
+     "actividad": {
+      "es": "Mañana, no mires el celular durante los primeros 15 minutos del día.",
+      "en": "Tomorrow, don’t look at your phone for the first 15 minutes of the day.",
+      "pt": "Amanhã, não olhe o celular nos primeiros 15 minutos do dia.",
+      "fr": "Demain, ne regarde pas ton téléphone pendant les 15 premières minutes.",
+      "de": "Schau morgen in den ersten 15 Minuten des Tages nicht aufs Handy.",
+      "it": "Domani non guardare il telefono nei primi 15 minuti della giornata.",
+      "ja": "明日は、起きてから15分間スマホを見ないようにしましょう。",
+      "ko": "내일은 하루의 첫 15분 동안 휴대폰을 보지 마세요.",
+      "zh": "明天起床后的前15分钟不要看手机。"
+     }
+    }
+   ]
+  }
+ ]
 }
