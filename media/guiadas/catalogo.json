@@ -14,7 +14,16 @@
     "it": "Respira e lascia andare la giornata",
     "ja": "呼吸して一日を手放す",
     "ko": "숨 쉬며 하루를 내려놓기",
-    "zh": "呼吸，放下这一天"
+    "zh": "呼吸，放下这一天",
+    "nl": "Adem en laat de dag los",
+    "hi": "साँस लें और दिन को जाने दें",
+    "uk": "Дихай і відпусти день",
+    "ar": "تنفّس ودع يومك يمضي",
+    "id": "Bernapas dan lepaskan hari ini",
+    "vi": "Hít thở và buông bỏ một ngày",
+    "th": "หายใจและปล่อยวางวันนี้",
+    "zh-tw": "呼吸，放下這一天",
+    "zh-TW": "呼吸，放下這一天"
    },
    "descripcion": {
     "es": "Una respiración guiada para bajar el ritmo y soltar la tensión del día.",
@@ -25,7 +34,16 @@
     "it": "Una respirazione guidata per rallentare e sciogliere la tensione della giornata.",
     "ja": "ペースを落として、一日の緊張を手放すための呼吸ガイド。",
     "ko": "속도를 늦추고 하루의 긴장을 풀어 주는 호흡 가이드.",
-    "zh": "一段引导式呼吸，帮你放慢节奏，释放一天的紧绷。"
+    "zh": "一段引导式呼吸，帮你放慢节奏，释放一天的紧绷。",
+    "nl": "Een begeleide ademhaling om te vertragen en de spanning van de dag los te laten.",
+    "hi": "धीमे होने और दिन का तनाव छोड़ने के लिए एक निर्देशित श्वास अभ्यास।",
+    "uk": "Кероване дихання, щоб сповільнитися й відпустити напругу дня.",
+    "ar": "تمرين تنفّس موجَّه لتبطئ إيقاعك وتتخلّص من توتر اليوم.",
+    "id": "Latihan napas terpandu untuk memperlambat ritme dan melepaskan ketegangan hari ini.",
+    "vi": "Bài thở có hướng dẫn giúp bạn chậm lại và buông bỏ căng thẳng trong ngày.",
+    "th": "การฝึกหายใจแบบมีผู้นำ เพื่อให้คุณช้าลงและปล่อยความตึงเครียดของวันนี้",
+    "zh-tw": "一段引導式呼吸，幫你放慢節奏，釋放一天的緊繃。",
+    "zh-TW": "一段引導式呼吸，幫你放慢節奏，釋放一天的緊繃。"
    },
    "duracionMin": 6,
    "audio": {
@@ -58,7 +76,16 @@
     "it": "Calma rapida",
     "ja": "クイック・リラックス",
     "ko": "빠르게 찾는 평온",
-    "zh": "快速平静"
+    "zh": "快速平静",
+    "nl": "Snel tot rust",
+    "hi": "तुरंत शांति",
+    "uk": "Швидкий спокій",
+    "ar": "هدوء سريع",
+    "id": "Tenang dengan cepat",
+    "vi": "Bình tĩnh nhanh",
+    "th": "สงบได้อย่างรวดเร็ว",
+    "zh-tw": "快速平靜",
+    "zh-TW": "快速平靜"
    },
    "descripcion": {
     "es": "Para cuando la mente va a mil: respiración y anclaje con los sentidos.",
@@ -69,7 +96,16 @@
     "it": "Quando la mente corre: respiro e radicamento attraverso i sensi.",
     "ja": "頭がいっぱいの時に。呼吸と五感で今に戻ります。",
     "ko": "마음이 너무 바쁠 때, 호흡과 감각으로 지금에 머물기.",
-    "zh": "当思绪纷乱时：用呼吸和感官回到当下。"
+    "zh": "当思绪纷乱时：用呼吸和感官回到当下。",
+    "nl": "Voor als je hoofd op hol slaat: ademhaling en aarding via je zintuigen.",
+    "hi": "जब मन तेज़ी से भाग रहा हो: साँस और इंद्रियों के ज़रिए खुद को स्थिर करना।",
+    "uk": "Коли думки мчать: дихання й заземлення через відчуття.",
+    "ar": "عندما تتسارع أفكارك: تنفّس وتثبيت عبر حواسك.",
+    "id": "Saat pikiranmu berpacu: napas dan grounding lewat pancaindramu.",
+    "vi": "Khi đầu óc rối bời: hít thở và neo mình lại qua các giác quan.",
+    "th": "เมื่อความคิดวิ่งวุ่น: หายใจและกลับมาอยู่กับปัจจุบันผ่านประสาทสัมผัส",
+    "zh-tw": "當思緒紛亂時：用呼吸和感官回到當下。",
+    "zh-TW": "當思緒紛亂時：用呼吸和感官回到當下。"
    },
    "duracionMin": 4,
    "audio": {
@@ -102,7 +138,16 @@
     "it": "Quando arriva un’onda d’ansia",
     "ja": "不安の波が来たときに",
     "ko": "불안의 파도가 밀려올 때",
-    "zh": "当焦虑的浪潮来袭"
+    "zh": "当焦虑的浪潮来袭",
+    "nl": "Als er een golf van angst komt",
+    "hi": "जब चिंता की लहर आए",
+    "uk": "Коли накочує хвиля тривоги",
+    "ar": "عندما تأتي موجة القلق",
+    "id": "Saat gelombang cemas datang",
+    "vi": "Khi cơn sóng lo âu ập đến",
+    "th": "เมื่อคลื่นความวิตกกังวลมาถึง",
+    "zh-tw": "當焦慮的浪潮來襲",
+    "zh-TW": "當焦慮的浪潮來襲"
    },
    "descripcion": {
     "es": "Acompaña la ola sin pelear con ella, con respiración y anclaje.",
@@ -113,7 +158,16 @@
     "it": "Accompagna l’onda senza combatterla, con respiro e radicamento.",
     "ja": "呼吸とグラウンディングで、波と闘わずに寄り添う。",
     "ko": "호흡과 그라운딩으로 파도와 싸우지 않고 함께해요.",
-    "zh": "用呼吸与扎根陪伴浪潮，而不是与它对抗。"
+    "zh": "用呼吸与扎根陪伴浪潮，而不是与它对抗。",
+    "nl": "Surf op de golf zonder ertegen te vechten, met ademhaling en aarding.",
+    "hi": "साँस और स्थिरता के साथ, उससे लड़े बिना लहर पर सवार हो जाएँ।",
+    "uk": "Пройди хвилю, не борючись із нею, з диханням і заземленням.",
+    "ar": "اركب الموجة دون أن تقاومها، بالتنفّس والتثبيت.",
+    "id": "Ikuti gelombangnya tanpa melawan, dengan napas dan grounding.",
+    "vi": "Lướt theo con sóng mà không chống lại, bằng hơi thở và sự neo giữ.",
+    "th": "โต้คลื่นไปโดยไม่ต่อต้าน ด้วยลมหายใจและการตั้งหลัก",
+    "zh-tw": "用呼吸與紮根陪伴浪潮，而不是與它對抗。",
+    "zh-TW": "用呼吸與紮根陪伴浪潮，而不是與它對抗。"
    },
    "duracionMin": 4,
    "audio": {
@@ -145,7 +199,16 @@
     "it": "Respirazione 4-7-8 per dormire",
     "ja": "眠りのための4-7-8呼吸",
     "ko": "잠을 위한 4-7-8 호흡",
-    "zh": "助眠4-7-8呼吸法"
+    "zh": "助眠4-7-8呼吸法",
+    "nl": "4-7-8-ademhaling om te slapen",
+    "hi": "नींद के लिए 4-7-8 श्वास",
+    "uk": "Дихання 4-7-8 для сну",
+    "ar": "تنفّس 4-7-8 للنوم",
+    "id": "Napas 4-7-8 untuk tidur",
+    "vi": "Thở 4-7-8 để ngủ",
+    "th": "หายใจแบบ 4-7-8 เพื่อการนอน",
+    "zh-tw": "助眠4-7-8呼吸法",
+    "zh-TW": "助眠4-7-8呼吸法"
    },
    "descripcion": {
     "es": "Una respiración sencilla para hacer ya acostado y dejar que llegue el sueño.",
@@ -156,7 +219,16 @@
     "it": "Una respirazione semplice da fare a letto per lasciar arrivare il sonno.",
     "ja": "ベッドの中でできるシンプルな呼吸法。自然な眠りへ。",
     "ko": "침대에 누워 하는 간단한 호흡으로 잠을 맞이하세요.",
-    "zh": "躺在床上就能做的简单呼吸，让睡意自然到来。"
+    "zh": "躺在床上就能做的简单呼吸，让睡意自然到来。",
+    "nl": "Een eenvoudige ademoefening om in bed te doen en de slaap te laten komen.",
+    "hi": "बिस्तर पर करने के लिए एक आसान श्वास अभ्यास, ताकि नींद अपने आप आए।",
+    "uk": "Проста дихальна практика в ліжку, щоб сон прийшов сам.",
+    "ar": "تمرين تنفّس بسيط تمارسه في السرير ليأتيك النوم.",
+    "id": "Latihan napas sederhana yang bisa dilakukan di tempat tidur agar kantuk datang.",
+    "vi": "Bài thở đơn giản để thực hiện trên giường và đón giấc ngủ đến.",
+    "th": "การฝึกหายใจง่าย ๆ ทำบนเตียง เพื่อให้ความง่วงค่อย ๆ มาเยือน",
+    "zh-tw": "躺在床上就能做的簡單呼吸，讓睡意自然到來。",
+    "zh-TW": "躺在床上就能做的簡單呼吸，讓睡意自然到來。"
    },
    "duracionMin": 5,
    "audio": {
@@ -188,7 +260,16 @@
     "it": "Lascia andare le preoccupazioni prima di dormire",
     "ja": "眠る前に心配ごとを手放す",
     "ko": "잠들기 전 걱정 내려놓기",
-    "zh": "睡前放下担忧"
+    "zh": "睡前放下担忧",
+    "nl": "Zorgen loslaten voor het slapen",
+    "hi": "सोने से पहले चिंताएँ छोड़ें",
+    "uk": "Відпусти тривоги перед сном",
+    "ar": "تخلَّ عن همومك قبل النوم",
+    "id": "Lepaskan kekhawatiran sebelum tidur",
+    "vi": "Buông lo âu trước khi ngủ",
+    "th": "ปล่อยความกังวลก่อนนอน",
+    "zh-tw": "睡前放下擔憂",
+    "zh-TW": "睡前放下擔憂"
    },
    "descripcion": {
     "es": "Guarda los pendientes en una caja imaginaria y date permiso de descansar.",
@@ -199,7 +280,16 @@
     "it": "Riponi i pensieri in una scatola immaginaria e concediti di riposare.",
     "ja": "気がかりを想像の箱にしまって、休む許可を自分に。",
     "ko": "걱정을 상상의 상자에 넣고 쉬어도 된다고 허락해요.",
-    "zh": "把烦恼放进想象中的盒子，允许自己好好休息。"
+    "zh": "把烦恼放进想象中的盒子，允许自己好好休息。",
+    "nl": "Stop je zorgen in een denkbeeldige doos en geef jezelf toestemming om te rusten.",
+    "hi": "अपनी चिंताओं को एक काल्पनिक डिब्बे में रखें और खुद को आराम करने की अनुमति दें।",
+    "uk": "Поклади свої тривоги в уявну скриньку й дозволь собі відпочити.",
+    "ar": "ضع همومك في صندوق متخيَّل وامنح نفسك الإذن بالراحة.",
+    "id": "Simpan kekhawatiranmu di kotak khayalan dan izinkan dirimu beristirahat.",
+    "vi": "Cất những lo âu vào một chiếc hộp tưởng tượng và cho phép mình nghỉ ngơi.",
+    "th": "เก็บความกังวลไว้ในกล่องในจินตนาการ แล้วอนุญาตให้ตัวเองได้พัก",
+    "zh-tw": "把煩惱放進想象中的盒子，允許自己好好休息。",
+    "zh-TW": "把煩惱放進想象中的盒子，允許自己好好休息。"
    },
    "duracionMin": 5,
    "audio": {
@@ -232,7 +322,16 @@
     "it": "Scansione corporea per riposare",
     "ja": "休息のためのボディスキャン",
     "ko": "휴식을 위한 바디 스캔",
-    "zh": "放松身体扫描"
+    "zh": "放松身体扫描",
+    "nl": "Bodyscan om te rusten",
+    "hi": "आराम के लिए बॉडी स्कैन",
+    "uk": "Сканування тіла для відпочинку",
+    "ar": "مسح الجسم للاسترخاء",
+    "id": "Pemindaian tubuh untuk beristirahat",
+    "vi": "Quét cơ thể để nghỉ ngơi",
+    "th": "สแกนร่างกายเพื่อการพักผ่อน",
+    "zh-tw": "放鬆身體掃描",
+    "zh-TW": "放鬆身體掃描"
    },
    "descripcion": {
     "es": "Recorre tu cuerpo con atención y suelta la tensión de los pies a la cabeza.",
@@ -243,7 +342,16 @@
     "it": "Percorri il corpo con attenzione e sciogli la tensione dalla testa ai piedi.",
     "ja": "体に意識を向け、足先から頭まで緊張をほどきます。",
     "ko": "몸 구석구석에 주의를 기울이며 발끝부터 머리까지 긴장을 풀어요.",
-    "zh": "带着觉察扫描全身，从脚到头释放紧绷。"
+    "zh": "带着觉察扫描全身，从脚到头释放紧绷。",
+    "nl": "Breng je aandacht door je lichaam en laat de spanning los van top tot teen.",
+    "hi": "अपना ध्यान पूरे शरीर में घुमाएँ और सिर से पैर तक तनाव छोड़ें।",
+    "uk": "Проведи увагу тілом і відпусти напругу від голови до п’ят.",
+    "ar": "مرّر انتباهك عبر جسدك وحرّر التوتر من رأسك حتى قدميك.",
+    "id": "Alirkan perhatianmu ke seluruh tubuh dan lepaskan ketegangan dari kepala sampai kaki.",
+    "vi": "Đưa sự chú ý đi khắp cơ thể và thả lỏng căng thẳng từ đầu đến chân.",
+    "th": "เคลื่อนความใส่ใจไปทั่วร่างกาย และปล่อยความตึงเครียดตั้งแต่ศีรษะจรดปลายเท้า",
+    "zh-tw": "帶著覺察掃描全身，從腳到頭釋放緊繃。",
+    "zh-TW": "帶著覺察掃描全身，從腳到頭釋放緊繃。"
    },
    "duracionMin": 6,
    "audio": {
@@ -276,7 +384,16 @@
     "it": "Rilassamento muscolare progressivo",
     "ja": "漸進的筋弛緩法",
     "ko": "점진적 근육 이완",
-    "zh": "渐进式肌肉放松"
+    "zh": "渐进式肌肉放松",
+    "nl": "Progressieve spierontspanning",
+    "hi": "प्रगतिशील मांसपेशी विश्राम",
+    "uk": "Прогресивна м’язова релаксація",
+    "ar": "الاسترخاء العضلي التدريجي",
+    "id": "Relaksasi otot progresif",
+    "vi": "Thư giãn cơ tăng dần",
+    "th": "การผ่อนคลายกล้ามเนื้อแบบก้าวหน้า",
+    "zh-tw": "漸進式肌肉放鬆",
+    "zh-TW": "漸進式肌肉放鬆"
    },
    "descripcion": {
     "es": "Tensa y suelta cada parte del cuerpo para sentir un descanso profundo.",
@@ -287,7 +404,16 @@
     "it": "Contrai e rilascia ogni parte del corpo per un riposo profondo.",
     "ja": "体の各部位を緊張させてゆるめ、深いリラックスへ。",
     "ko": "몸의 각 부위를 긴장시켰다가 풀어 깊은 휴식을 느껴요.",
-    "zh": "逐一收紧并放松身体各部位，感受深度休息。"
+    "zh": "逐一收紧并放松身体各部位，感受深度休息。",
+    "nl": "Span elk deel van je lichaam aan en laat los voor diepe rust.",
+    "hi": "गहरे आराम के लिए शरीर के हर हिस्से को कसें और फिर ढीला छोड़ें।",
+    "uk": "Напружуй і розслабляй кожну частину тіла, щоб відчути глибокий відпочинок.",
+    "ar": "شُدّ كل جزء من جسدك ثم أرخِه لتشعر براحة عميقة.",
+    "id": "Tegangkan lalu lemaskan setiap bagian tubuh untuk merasakan istirahat yang dalam.",
+    "vi": "Siết rồi thả lỏng từng phần cơ thể để cảm nhận sự nghỉ ngơi sâu.",
+    "th": "เกร็งแล้วคลายร่างกายทีละส่วน เพื่อสัมผัสการพักผ่อนอย่างลึกซึ้ง",
+    "zh-tw": "逐一收緊並放鬆身體各部位，感受深度休息。",
+    "zh-TW": "逐一收緊並放鬆身體各部位，感受深度休息。"
    },
    "duracionMin": 4,
    "audio": {
@@ -320,7 +446,16 @@
     "it": "Pausa di calma al lavoro",
     "ja": "仕事中の穏やかな休憩",
     "ko": "일하다가 잠깐, 평온한 쉼",
-    "zh": "工作中的平静小憩"
+    "zh": "工作中的平静小憩",
+    "nl": "Een rustige pauze op het werk",
+    "hi": "काम के बीच एक शांत विराम",
+    "uk": "Спокійна пауза на роботі",
+    "ar": "استراحة هادئة في العمل",
+    "id": "Jeda tenang saat bekerja",
+    "vi": "Khoảng nghỉ bình yên ở nơi làm việc",
+    "th": "พักอย่างสงบระหว่างทำงาน",
+    "zh-tw": "工作中的平靜小憩",
+    "zh-TW": "工作中的平靜小憩"
    },
    "descripcion": {
     "es": "Unos minutos frente al escritorio para soltar el estrés y volver con foco.",
@@ -331,7 +466,16 @@
     "it": "Pochi minuti alla scrivania per lasciar andare lo stress e tornare concentrato.",
     "ja": "デスクで数分、ストレスを手放して集中を取り戻す。",
     "ko": "책상 앞에서 몇 분, 스트레스를 풀고 다시 집중해요.",
-    "zh": "在办公桌前几分钟，释放压力，重新专注。"
+    "zh": "在办公桌前几分钟，释放压力，重新专注。",
+    "nl": "Een paar minuten aan je bureau om stress los te laten en geconcentreerd terug te komen.",
+    "hi": "अपनी डेस्क पर कुछ मिनट, तनाव छोड़ने और एकाग्र होकर लौटने के लिए।",
+    "uk": "Кілька хвилин за столом, щоб зняти стрес і повернутися зосередженим.",
+    "ar": "دقائق قليلة على مكتبك لتتخلّص من التوتر وتعود بتركيز.",
+    "id": "Beberapa menit di meja kerja untuk melepas stres dan kembali fokus.",
+    "vi": "Vài phút tại bàn làm việc để xả căng thẳng và trở lại tập trung.",
+    "th": "ไม่กี่นาทีที่โต๊ะทำงาน เพื่อคลายเครียดและกลับมามีสมาธิ",
+    "zh-tw": "在辦公桌前幾分鐘，釋放壓力，重新專注。",
+    "zh-TW": "在辦公桌前幾分鐘，釋放壓力，重新專注。"
    },
    "duracionMin": 3,
    "audio": {
@@ -364,7 +508,16 @@
     "it": "Mente chiara per concentrarti",
     "ja": "集中するためのクリアな心",
     "ko": "집중을 위한 맑은 마음",
-    "zh": "清晰头脑，专注当下"
+    "zh": "清晰头脑，专注当下",
+    "nl": "Een helder hoofd om te focussen",
+    "hi": "ध्यान केंद्रित करने के लिए साफ़ मन",
+    "uk": "Ясний розум для зосередження",
+    "ar": "ذهن صافٍ للتركيز",
+    "id": "Pikiran jernih untuk fokus",
+    "vi": "Tâm trí sáng rõ để tập trung",
+    "th": "จิตใจแจ่มใสเพื่อการโฟกัส",
+    "zh-tw": "清晰頭腦，專注當下",
+    "zh-TW": "清晰頭腦，專注當下"
    },
    "descripcion": {
     "es": "Junta tu atención en un solo lugar antes de estudiar o trabajar.",
@@ -375,7 +528,16 @@
     "it": "Raccogli l’attenzione prima di studiare o lavorare.",
     "ja": "勉強や仕事の前に、意識を一つにまとめます。",
     "ko": "공부나 일을 시작하기 전에 주의를 한곳에 모아요.",
-    "zh": "学习或工作前，把注意力集中到一处。"
+    "zh": "学习或工作前，把注意力集中到一处。",
+    "nl": "Breng je aandacht samen voordat je gaat studeren of werken.",
+    "hi": "पढ़ाई या काम से पहले अपना ध्यान एक जगह इकट्ठा करें।",
+    "uk": "Збери увагу в одній точці перед навчанням чи роботою.",
+    "ar": "اجمع انتباهك في مكان واحد قبل الدراسة أو العمل.",
+    "id": "Kumpulkan perhatianmu di satu titik sebelum belajar atau bekerja.",
+    "vi": "Gom sự chú ý về một điểm trước khi học hoặc làm việc.",
+    "th": "รวบรวมความใส่ใจไว้ที่จุดเดียวก่อนเรียนหรือทำงาน",
+    "zh-tw": "學習或工作前，把注意力集中到一處。",
+    "zh-TW": "學習或工作前，把注意力集中到一處。"
    },
    "duracionMin": 4,
    "audio": {
@@ -407,7 +569,16 @@
     "it": "Gratitudine prima di dormire",
     "ja": "眠る前の感謝",
     "ko": "잠들기 전 감사",
-    "zh": "睡前感恩"
+    "zh": "睡前感恩",
+    "nl": "Dankbaarheid voor het slapen",
+    "hi": "सोने से पहले कृतज्ञता",
+    "uk": "Вдячність перед сном",
+    "ar": "امتنان قبل النوم",
+    "id": "Bersyukur sebelum tidur",
+    "vi": "Biết ơn trước khi ngủ",
+    "th": "ความขอบคุณก่อนนอน",
+    "zh-tw": "睡前感恩",
+    "zh-TW": "睡前感恩"
    },
    "descripcion": {
     "es": "Cierra el día encontrando lo que estuvo bien, por pequeño que sea.",
@@ -418,7 +589,16 @@
     "it": "Chiudi la giornata trovando ciò che è andato bene, anche se piccolo.",
     "ja": "どんなに小さくても、良かったことを見つけて一日を締めくくる。",
     "ko": "아무리 작아도 좋았던 일을 찾으며 하루를 마무리해요.",
-    "zh": "找到今天美好的小事，温柔地结束这一天。"
+    "zh": "找到今天美好的小事，温柔地结束这一天。",
+    "nl": "Sluit je dag af door te zoeken wat goed ging, hoe klein ook.",
+    "hi": "अपने दिन का अंत यह खोजकर करें कि क्या अच्छा रहा, चाहे वह कितना भी छोटा हो।",
+    "uk": "Заверши день, шукаючи те, що вдалося, навіть найменше.",
+    "ar": "اختم يومك بالبحث عمّا سار على ما يرام، مهما كان صغيرًا.",
+    "id": "Tutup harimu dengan menemukan hal baik yang terjadi, sekecil apa pun.",
+    "vi": "Khép lại ngày bằng cách tìm những điều tốt đẹp, dù nhỏ đến đâu.",
+    "th": "ปิดท้ายวันด้วยการมองหาสิ่งดี ๆ ที่เกิดขึ้น ไม่ว่าจะเล็กแค่ไหน",
+    "zh-tw": "找到今天美好的小事，溫柔地結束這一天。",
+    "zh-TW": "找到今天美好的小事，溫柔地結束這一天。"
    },
    "duracionMin": 4,
    "audio": {
@@ -451,7 +631,16 @@
     "it": "Parlati con gentilezza",
     "ja": "自分にやさしく語りかける",
     "ko": "나에게 다정하게 말하기",
-    "zh": "温柔地对自己说话"
+    "zh": "温柔地对自己说话",
+    "nl": "Spreek vriendelijk tegen jezelf",
+    "hi": "खुद से प्यार से बात करें",
+    "uk": "Говори з собою лагідно",
+    "ar": "تحدّث إلى نفسك بلطف",
+    "id": "Bicaralah pada dirimu dengan lembut",
+    "vi": "Nói với chính mình thật dịu dàng",
+    "th": "พูดกับตัวเองอย่างอ่อนโยน",
+    "zh-tw": "溫柔地對自己說話",
+    "zh-TW": "溫柔地對自己說話"
    },
    "descripcion": {
     "es": "Para los días en que te exiges demasiado: trátate como a alguien que quieres.",
@@ -462,7 +651,16 @@
     "it": "Per i giorni in cui sei troppo severo con te: trattati come qualcuno che ami.",
     "ja": "自分に厳しすぎる日に。大切な人のように自分を扱う。",
     "ko": "스스로에게 너무 엄격한 날, 사랑하는 사람처럼 나를 대해요.",
-    "zh": "在对自己太苛刻的日子里，像对待所爱之人一样对待自己。"
+    "zh": "在对自己太苛刻的日子里，像对待所爱之人一样对待自己。",
+    "nl": "Voor dagen waarop je te streng bent voor jezelf: behandel jezelf als iemand van wie je houdt.",
+    "hi": "उन दिनों के लिए जब आप खुद पर बहुत सख़्त होते हैं: खुद से वैसे पेश आएँ जैसे किसी अपने से।",
+    "uk": "Для днів, коли ти надто суворий до себе: стався до себе, як до того, кого любиш.",
+    "ar": "للأيام التي تقسو فيها على نفسك: عامل نفسك كمن تحب.",
+    "id": "Untuk hari-hari saat kamu terlalu keras pada diri sendiri: perlakukan dirimu seperti orang yang kamu sayangi.",
+    "vi": "Cho những ngày bạn quá khắt khe với bản thân: hãy đối xử với mình như với người bạn thương.",
+    "th": "สำหรับวันที่คุณเข้มงวดกับตัวเองเกินไป: ดูแลตัวเองเหมือนคนที่คุณรัก",
+    "zh-tw": "在對自己太苛刻的日子裡，像對待所愛之人一樣對待自己。",
+    "zh-TW": "在對自己太苛刻的日子裡，像對待所愛之人一樣對待自己。"
    },
    "duracionMin": 4,
    "audio": {
@@ -495,7 +693,16 @@
     "it": "Inizia la giornata con calma",
     "ja": "穏やかに一日を始める",
     "ko": "차분하게 하루 시작하기",
-    "zh": "平静地开始新的一天"
+    "zh": "平静地开始新的一天",
+    "nl": "Begin je dag rustig",
+    "hi": "अपना दिन शांति से शुरू करें",
+    "uk": "Почни день спокійно",
+    "ar": "ابدأ يومك بهدوء",
+    "id": "Mulai harimu dengan tenang",
+    "vi": "Bắt đầu ngày mới thật bình yên",
+    "th": "เริ่มต้นวันอย่างสงบ",
+    "zh-tw": "平靜地開始新的一天",
+    "zh-TW": "平靜地開始新的一天"
    },
    "descripcion": {
     "es": "Unos minutos al despertar para elegir con qué intención vivir tu día.",
@@ -506,7 +713,16 @@
     "it": "Pochi minuti al risveglio per scegliere l’intenzione della giornata.",
     "ja": "目覚めて数分、今日の意図を決めましょう。",
     "ko": "눈뜬 뒤 몇 분, 오늘의 마음가짐을 정해요.",
-    "zh": "醒来后几分钟，为今天选择一个心意。"
+    "zh": "醒来后几分钟，为今天选择一个心意。",
+    "nl": "Een paar minuten na het wakker worden om de intentie voor je dag te kiezen.",
+    "hi": "जागने के बाद कुछ मिनट, अपने दिन का इरादा चुनने के लिए।",
+    "uk": "Кілька хвилин після пробудження, щоб обрати намір на день.",
+    "ar": "دقائق قليلة بعد الاستيقاظ لتختار نيّتك لهذا اليوم.",
+    "id": "Beberapa menit setelah bangun untuk memilih niat hari ini.",
+    "vi": "Vài phút sau khi thức dậy để chọn ý định cho ngày của bạn.",
+    "th": "ไม่กี่นาทีหลังตื่นนอน เพื่อเลือกความตั้งใจสำหรับวันนี้",
+    "zh-tw": "醒來後幾分鐘，為今天選擇一個心意。",
+    "zh-TW": "醒來後幾分鐘，為今天選擇一個心意。"
    },
    "duracionMin": 3,
    "audio": {
@@ -539,7 +755,16 @@
     "it": "Il faro della baia serena",
     "ja": "静かな入り江の灯台",
     "ko": "고요한 만의 등대",
-    "zh": "宁静海湾的灯塔"
+    "zh": "宁静海湾的灯塔",
+    "nl": "De vuurtoren in de stille baai",
+    "hi": "शांत खाड़ी का प्रकाशस्तंभ",
+    "uk": "Маяк у тихій затоці",
+    "ar": "المنارة في الخليج الهادئ",
+    "id": "Mercusuar di teluk yang tenang",
+    "vi": "Ngọn hải đăng trong vịnh lặng",
+    "th": "ประภาคารในอ่าวอันเงียบสงบ",
+    "zh-tw": "寧靜海灣的燈塔",
+    "zh-TW": "寧靜海灣的燈塔"
    },
    "descripcion": {
     "es": "Tomás enciende la luz del faro mientras las olas mecen la noche.",
@@ -550,7 +775,16 @@
     "it": "Tomás accende il faro mentre le onde cullano la notte.",
     "ja": "波が夜をゆらす中、トマスは灯台に明かりをともす。",
     "ko": "파도가 밤을 흔드는 동안 토마스는 등대에 불을 밝혀요.",
-    "zh": "海浪轻摇夜色，托马斯点亮了灯塔。"
+    "zh": "海浪轻摇夜色，托马斯点亮了灯塔。",
+    "nl": "Tomás steekt de vuurtoren aan terwijl de golven de nacht wiegen.",
+    "hi": "लहरें रात को झुलाती हैं और तोमास प्रकाशस्तंभ जलाता है।",
+    "uk": "Томас запалює маяк, поки хвилі колишуть ніч.",
+    "ar": "يُضيء توماس المنارة بينما تهدهد الأمواج الليل.",
+    "id": "Tomás menyalakan mercusuar sementara ombak mengayun malam.",
+    "vi": "Tomás thắp sáng ngọn hải đăng trong khi sóng ru đêm.",
+    "th": "โตมัสจุดไฟประภาคาร ขณะที่คลื่นไกวกล่อมค่ำคืน",
+    "zh-tw": "海浪輕搖夜色，托馬斯點亮了燈塔。",
+    "zh-TW": "海浪輕搖夜色，托馬斯點亮了燈塔。"
    },
    "duracionMin": 7,
    "audio": {
@@ -582,7 +816,16 @@
     "it": "Il treno della notte lenta",
     "ja": "ゆっくり走る夜汽車",
     "ko": "느린 밤기차",
-    "zh": "缓缓的夜行列车"
+    "zh": "缓缓的夜行列车",
+    "nl": "De trage nachttrein",
+    "hi": "धीमी रात की ट्रेन",
+    "uk": "Повільний нічний потяг",
+    "ar": "قطار الليل البطيء",
+    "id": "Kereta malam yang pelan",
+    "vi": "Chuyến tàu đêm chậm rãi",
+    "th": "รถไฟกลางคืนที่แล่นช้า ๆ",
+    "zh-tw": "緩緩的夜行列車",
+    "zh-TW": "緩緩的夜行列車"
    },
    "descripcion": {
     "es": "Un viaje tibio por el campo, mecido por el ritmo del tren.",
@@ -593,7 +836,16 @@
     "it": "Un viaggio tiepido in campagna, cullato dal ritmo del treno.",
     "ja": "列車のリズムにゆられる、あたたかな田舎の旅。",
     "ko": "기차의 리듬에 흔들리며 떠나는 포근한 시골 여행.",
-    "zh": "随着列车的节奏，在乡间温暖地旅行。"
+    "zh": "随着列车的节奏，在乡间温暖地旅行。",
+    "nl": "Een warme reis door het platteland, gewiegd door het ritme van de trein.",
+    "hi": "गाँवों के बीच एक सुकून भरा सफ़र, ट्रेन की लय में झूलते हुए।",
+    "uk": "Затишна подорож полями, під колисковий ритм потяга.",
+    "ar": "رحلة دافئة عبر الريف، على إيقاع القطار الهادئ.",
+    "id": "Perjalanan hangat melintasi pedesaan, diayun irama kereta.",
+    "vi": "Hành trình ấm áp qua miền quê, đung đưa theo nhịp tàu.",
+    "th": "การเดินทางอันอบอุ่นผ่านชนบท ไกวไปตามจังหวะของรถไฟ",
+    "zh-tw": "隨著列車的節奏，在鄉間溫暖地旅行。",
+    "zh-TW": "隨著列車的節奏，在鄉間溫暖地旅行。"
    },
    "duracionMin": 5,
    "audio": {
@@ -625,7 +877,16 @@
     "it": "La baita sotto la pioggia",
     "ja": "雨の中の山小屋",
     "ko": "빗속의 오두막",
-    "zh": "雨中的小木屋"
+    "zh": "雨中的小木屋",
+    "nl": "De hut in de regen",
+    "hi": "बारिश में झोपड़ी",
+    "uk": "Хатинка під дощем",
+    "ar": "الكوخ تحت المطر",
+    "id": "Pondok di tengah hujan",
+    "vi": "Căn chòi trong mưa",
+    "th": "กระท่อมกลางสายฝน",
+    "zh-tw": "雨中的小木屋",
+    "zh-TW": "雨中的小木屋"
    },
    "descripcion": {
     "es": "Fuego, lluvia en el techo y un gato que ronronea en el bosque.",
@@ -636,7 +897,16 @@
     "it": "Il fuoco, la pioggia sul tetto e un gatto che fa le fusa nel bosco.",
     "ja": "暖炉の火、屋根の雨音、森で喉を鳴らす猫。",
     "ko": "벽난로 불꽃, 지붕 위 빗소리, 숲속에서 가르랑대는 고양이.",
-    "zh": "炉火、屋顶的雨声，和林中呼噜的小猫。"
+    "zh": "炉火、屋顶的雨声，和林中呼噜的小猫。",
+    "nl": "Een haardvuur, regen op het dak en een spinnende kat in het bos.",
+    "hi": "जंगल में जलती आग, छत पर बारिश और घुरघुराती बिल्ली।",
+    "uk": "Вогонь у печі, дощ по даху і муркотливий кіт у лісі.",
+    "ar": "نار دافئة، ومطر على السقف، وقطة تخرخر في الغابة.",
+    "id": "Api unggun, hujan di atap, dan kucing yang mendengkur di hutan.",
+    "vi": "Bếp lửa, tiếng mưa trên mái và chú mèo kêu rừ rừ giữa rừng.",
+    "th": "กองไฟ เสียงฝนบนหลังคา และแมวที่ครางเบา ๆ ในป่า",
+    "zh-tw": "爐火、屋頂的雨聲，和林中呼嚕的小貓。",
+    "zh-TW": "爐火、屋頂的雨聲，和林中呼嚕的小貓。"
    },
    "duracionMin": 5,
    "audio": {
@@ -668,7 +938,16 @@
     "it": "Il giardino della luna",
     "ja": "月の庭",
     "ko": "달의 정원",
-    "zh": "月光花园"
+    "zh": "月光花园",
+    "nl": "De maantuin",
+    "hi": "चाँद का बगीचा",
+    "uk": "Місячний сад",
+    "ar": "حديقة القمر",
+    "id": "Taman bulan",
+    "vi": "Khu vườn ánh trăng",
+    "th": "สวนแห่งดวงจันทร์",
+    "zh-tw": "月光花園",
+    "zh-TW": "月光花園"
    },
    "descripcion": {
     "es": "Un jardín que florece de noche, con luciérnagas y una fuente que canta.",
@@ -679,7 +958,16 @@
     "it": "Un giardino che fiorisce di notte, con lucciole e una fontana che canta.",
     "ja": "ホタルと歌う泉のある、夜に咲く庭。",
     "ko": "반딧불이와 노래하는 분수가 있는, 밤에 피는 정원.",
-    "zh": "夜晚绽放的花园，有萤火虫和歌唱的泉水。"
+    "zh": "夜晚绽放的花园，有萤火虫和歌唱的泉水。",
+    "nl": "Een tuin die 's nachts bloeit, met vuurvliegjes en een zingende fontein.",
+    "hi": "रात में खिलने वाला बगीचा, जुगनुओं और गाते फव्वारे के साथ।",
+    "uk": "Сад, що розквітає вночі, зі світлячками та співочим фонтаном.",
+    "ar": "حديقة تُزهر ليلًا، فيها يراعات ونافورة تغنّي.",
+    "id": "Taman yang mekar di malam hari, dengan kunang-kunang dan air mancur yang bernyanyi.",
+    "vi": "Khu vườn nở hoa về đêm, với đom đóm và đài phun nước biết hát.",
+    "th": "สวนที่ผลิบานยามค่ำคืน มีหิ่งห้อยและน้ำพุที่ขับขาน",
+    "zh-tw": "夜晚綻放的花園，有螢火蟲和歌唱的泉水。",
+    "zh-TW": "夜晚綻放的花園，有螢火蟲和歌唱的泉水。"
    },
    "duracionMin": 5,
    "audio": {
@@ -711,7 +999,16 @@
     "it": "L’orsetto che contava le stelle",
     "ja": "星をかぞえたこぐま",
     "ko": "별을 세던 아기곰",
-    "zh": "数星星的小熊"
+    "zh": "数星星的小熊",
+    "nl": "Het beertje dat sterren telde",
+    "hi": "तारे गिनने वाला नन्हा भालू",
+    "uk": "Ведмежа, що рахувало зірки",
+    "ar": "الدبدوب الذي كان يعدّ النجوم",
+    "id": "Beruang kecil yang menghitung bintang",
+    "vi": "Chú gấu nhỏ đếm sao",
+    "th": "หมีน้อยผู้นับดวงดาว",
+    "zh-tw": "數星星的小熊",
+    "zh-TW": "數星星的小熊"
    },
    "descripcion": {
     "es": "Para niños: Tobi aprende a dormirse respirando con cada estrella.",
@@ -722,7 +1019,16 @@
     "it": "Per bambini: Tobi impara ad addormentarsi respirando con ogni stella.",
     "ja": "子ども向け：トビは星ごとに呼吸して眠ることを学びます。",
     "ko": "어린이용: 토비는 별마다 숨을 쉬며 잠드는 법을 배워요.",
-    "zh": "儿童故事：小熊托比学会随着每颗星星呼吸入睡。"
+    "zh": "儿童故事：小熊托比学会随着每颗星星呼吸入睡。",
+    "nl": "Voor kinderen: Tobi leert in slaap te vallen door bij elke ster te ademen.",
+    "hi": "बच्चों के लिए: टोबी हर तारे के साथ साँस लेकर सोना सीखता है।",
+    "uk": "Для дітей: Тобі вчиться засинати, дихаючи з кожною зіркою.",
+    "ar": "للأطفال: يتعلّم توبي أن ينام وهو يتنفّس مع كل نجمة.",
+    "id": "Untuk anak-anak: Tobi belajar tertidur sambil bernapas di setiap bintang.",
+    "vi": "Dành cho trẻ em: Tobi học cách chìm vào giấc ngủ, thở theo từng ngôi sao.",
+    "th": "สำหรับเด็ก: โทบีเรียนรู้ที่จะหลับไปพร้อมลมหายใจกับดาวทุกดวง",
+    "zh-tw": "兒童故事：小熊託比學會隨著每顆星星呼吸入睡。",
+    "zh-TW": "兒童故事：小熊託比學會隨著每顆星星呼吸入睡。"
    },
    "duracionMin": 5,
    "audio": {
@@ -754,7 +1060,16 @@
     "it": "La balena che cantava ninne nanne",
     "ja": "子守唄をうたうクジラ",
     "ko": "자장가를 부르던 고래",
-    "zh": "唱摇篮曲的鲸鱼"
+    "zh": "唱摇篮曲的鲸鱼",
+    "nl": "De walvis die slaapliedjes zong",
+    "hi": "लोरी गाने वाली व्हेल",
+    "uk": "Кит, що співав колискові",
+    "ar": "الحوت الذي كان يغنّي التهويدات",
+    "id": "Paus yang menyanyikan lagu nina bobo",
+    "vi": "Chú cá voi hát ru",
+    "th": "วาฬผู้ร้องเพลงกล่อมนอน",
+    "zh-tw": "唱搖籃曲的鯨魚",
+    "zh-TW": "唱搖籃曲的鯨魚"
    },
    "descripcion": {
     "es": "Para niños: Luna canta en el fondo del mar y todos se duermen.",
@@ -765,7 +1080,16 @@
     "it": "Per bambini: Luna canta in fondo al mare e tutti si addormentano.",
     "ja": "子ども向け：海の底でルナが歌い、みんな眠りにつきます。",
     "ko": "어린이용: 바다 깊은 곳에서 루나가 노래하면 모두 잠들어요.",
-    "zh": "儿童故事：鲸鱼露娜在海底歌唱，大家都睡着了。"
+    "zh": "儿童故事：鲸鱼露娜在海底歌唱，大家都睡着了。",
+    "nl": "Voor kinderen: Luna zingt op de bodem van de zee en iedereen valt in slaap.",
+    "hi": "बच्चों के लिए: लूना समुद्र की गहराई में गाती है और सब सो जाते हैं।",
+    "uk": "Для дітей: Луна співає на дні моря, і всі засинають.",
+    "ar": "للأطفال: تغنّي لونا في قاع البحر فينام الجميع.",
+    "id": "Untuk anak-anak: Luna bernyanyi di dasar laut dan semua pun tertidur.",
+    "vi": "Dành cho trẻ em: Luna hát dưới đáy biển và mọi người đều say ngủ.",
+    "th": "สำหรับเด็ก: ลูนาร้องเพลงที่ก้นทะเล แล้วทุกคนก็หลับใหล",
+    "zh-tw": "兒童故事：鯨魚露娜在海底歌唱，大家都睡著了。",
+    "zh-TW": "兒童故事：鯨魚露娜在海底歌唱，大家都睡著了。"
    },
    "duracionMin": 5,
    "audio": {
@@ -798,7 +1122,16 @@
     "it": "7 giorni per dormire meglio",
     "ja": "よく眠るための7日間",
     "ko": "더 잘 자기 위한 7일",
-    "zh": "7天睡得更好"
+    "zh": "7天睡得更好",
+    "nl": "7 dagen om beter te slapen",
+    "hi": "बेहतर नींद के 7 दिन",
+    "uk": "7 днів для кращого сну",
+    "ar": "7 أيام لنوم أفضل",
+    "id": "7 hari untuk tidur lebih nyenyak",
+    "vi": "7 ngày để ngủ ngon hơn",
+    "th": "7 วันเพื่อการนอนที่ดีขึ้น",
+    "zh-tw": "7天睡得更好",
+    "zh-TW": "7天睡得更好"
    },
    "descripcion": {
     "es": "Una semana de prácticas guiadas y pequeños hábitos para preparar tu cuerpo y tu mente para el descanso.",
@@ -809,7 +1142,16 @@
     "it": "Una settimana di pratiche guidate e piccole abitudini per preparare corpo e mente al riposo.",
     "ja": "ガイド付きの練習と小さな習慣で、心と体を休息に向けて整える1週間。",
     "ko": "가이드 연습과 작은 습관으로 몸과 마음을 휴식에 맞춰 준비하는 일주일.",
-    "zh": "一周的引导练习与小习惯，让身心为休息做好准备。"
+    "zh": "一周的引导练习与小习惯，让身心为休息做好准备。",
+    "nl": "Een week met begeleide oefeningen en kleine gewoontes om je lichaam en geest voor te bereiden op rust.",
+    "hi": "निर्देशित अभ्यासों और छोटी आदतों का एक हफ़्ता, ताकि आपका शरीर और मन आराम के लिए तैयार हो।",
+    "uk": "Тиждень керованих практик і маленьких звичок, щоб підготувати тіло й розум до відпочинку.",
+    "ar": "أسبوع من التمارين الموجَّهة والعادات الصغيرة لتهيئة جسدك وذهنك للراحة.",
+    "id": "Seminggu latihan terpandu dan kebiasaan kecil untuk menyiapkan tubuh dan pikiranmu beristirahat.",
+    "vi": "Một tuần với các bài tập có hướng dẫn và thói quen nhỏ để chuẩn bị cơ thể và tâm trí cho giấc ngủ.",
+    "th": "หนึ่งสัปดาห์ของการฝึกแบบมีผู้นำและนิสัยเล็ก ๆ เพื่อเตรียมร่างกายและจิตใจให้พร้อมพักผ่อน",
+    "zh-tw": "一週的引導練習與小習慣，讓身心為休息做好準備。",
+    "zh-TW": "一週的引導練習與小習慣，讓身心為休息做好準備。"
    },
    "dias": [
     {
@@ -824,7 +1166,16 @@
       "it": "Spegni gli schermi 30 minuti prima di andare a letto.",
       "ja": "寝る30分前に画面を消しましょう。",
       "ko": "잠들기 30분 전에 화면을 꺼 두세요.",
-      "zh": "睡前30分钟关掉所有屏幕。"
+      "zh": "睡前30分钟关掉所有屏幕。",
+      "nl": "Zet schermen 30 minuten voor het slapengaan uit.",
+      "hi": "सोने से 30 मिनट पहले स्क्रीन बंद कर दें।",
+      "uk": "Вимкни екрани за 30 хвилин до сну.",
+      "ar": "أطفئ الشاشات قبل النوم بثلاثين دقيقة.",
+      "id": "Matikan layar 30 menit sebelum tidur.",
+      "vi": "Tắt màn hình 30 phút trước khi đi ngủ.",
+      "th": "ปิดหน้าจอ 30 นาทีก่อนเข้านอน",
+      "zh-tw": "睡前30分鐘關掉所有螢幕。",
+      "zh-TW": "睡前30分鐘關掉所有螢幕。"
      }
     },
     {
@@ -839,7 +1190,16 @@
       "it": "Vai a letto e alzati alla stessa ora per tutta la settimana.",
       "ja": "一週間、同じ時間に寝て同じ時間に起きましょう。",
       "ko": "일주일 동안 같은 시간에 자고 같은 시간에 일어나세요.",
-      "zh": "这一周每天同一时间睡觉、同一时间起床。"
+      "zh": "这一周每天同一时间睡觉、同一时间起床。",
+      "nl": "Ga de hele week op dezelfde tijd naar bed en sta op dezelfde tijd op.",
+      "hi": "पूरे हफ़्ते एक ही समय पर सोएँ और जागें।",
+      "uk": "Цілий тиждень лягай і прокидайся в один і той самий час.",
+      "ar": "نم واستيقظ في الوقت نفسه طوال الأسبوع.",
+      "id": "Tidur dan bangun di jam yang sama sepanjang minggu.",
+      "vi": "Đi ngủ và thức dậy cùng một giờ suốt cả tuần.",
+      "th": "เข้านอนและตื่นนอนเวลาเดิมตลอดทั้งสัปดาห์",
+      "zh-tw": "這一週每天同一時間睡覺、同一時間起床。",
+      "zh-TW": "這一週每天同一時間睡覺、同一時間起床。"
      }
     },
     {
@@ -854,7 +1214,16 @@
       "it": "Abbassa le luci un’ora prima di dormire.",
       "ja": "寝る1時間前から照明を暗くしましょう。",
       "ko": "잠들기 한 시간 전부터 조명을 낮추세요.",
-      "zh": "睡前一小时把灯光调暗。"
+      "zh": "睡前一小时把灯光调暗。",
+      "nl": "Dim de lichten een uur voor het slapengaan.",
+      "hi": "सोने से एक घंटा पहले रोशनी धीमी कर दें।",
+      "uk": "Приглуши світло за годину до сну.",
+      "ar": "خفّف الإضاءة قبل النوم بساعة.",
+      "id": "Redupkan lampu satu jam sebelum tidur.",
+      "vi": "Giảm độ sáng đèn một giờ trước khi ngủ.",
+      "th": "หรี่ไฟลงหนึ่งชั่วโมงก่อนนอน",
+      "zh-tw": "睡前一小時把燈光調暗。",
+      "zh-TW": "睡前一小時把燈光調暗。"
      }
     },
     {
@@ -869,7 +1238,16 @@
       "it": "Prima di dormire, scrivi tre cose da fare domani.",
       "ja": "寝る前に、明日のやることを3つ書き出しましょう。",
       "ko": "자기 전에 내일 할 일 세 가지를 적어 보세요.",
-      "zh": "睡前写下明天要做的三件事。"
+      "zh": "睡前写下明天要做的三件事。",
+      "nl": "Schrijf voor het slapengaan drie taken voor morgen op.",
+      "hi": "सोने से पहले कल के तीन काम लिख लें।",
+      "uk": "Перед сном запиши три справи на завтра.",
+      "ar": "قبل النوم، اكتب ثلاث مهام للغد.",
+      "id": "Sebelum tidur, tulis tiga tugas untuk besok.",
+      "vi": "Trước khi ngủ, viết ra ba việc cho ngày mai.",
+      "th": "ก่อนนอน จดงานสามอย่างสำหรับพรุ่งนี้",
+      "zh-tw": "睡前寫下明天要做的三件事。",
+      "zh-TW": "睡前寫下明天要做的三件事。"
      }
     },
     {
@@ -884,7 +1262,16 @@
       "it": "Evita caffè e bevande con caffeina dopo le 14.",
       "ja": "午後2時以降はコーヒーなどカフェイン飲料を控えましょう。",
       "ko": "오후 2시 이후에는 커피와 카페인 음료를 피하세요.",
-      "zh": "下午两点后避免咖啡和含咖啡因的饮料。"
+      "zh": "下午两点后避免咖啡和含咖啡因的饮料。",
+      "nl": "Vermijd koffie en cafeïnehoudende dranken na 14.00 uur.",
+      "hi": "दोपहर 2 बजे के बाद कॉफ़ी और कैफ़ीन वाले पेय से बचें।",
+      "uk": "Уникай кави й напоїв із кофеїном після 14:00.",
+      "ar": "تجنّب القهوة والمشروبات المحتوية على الكافيين بعد الثانية ظهرًا.",
+      "id": "Hindari kopi dan minuman berkafein setelah pukul 14.00.",
+      "vi": "Tránh cà phê và đồ uống có caffeine sau 2 giờ chiều.",
+      "th": "หลีกเลี่ยงกาแฟและเครื่องดื่มที่มีคาเฟอีนหลังบ่ายสองโมง",
+      "zh-tw": "下午兩點後避免咖啡和含咖啡因的飲料。",
+      "zh-TW": "下午兩點後避免咖啡和含咖啡因的飲料。"
      }
     },
     {
@@ -899,7 +1286,16 @@
       "it": "Scrivi tre cose belle successe oggi, anche piccole.",
       "ja": "今日あった良いことを、小さくても3つ書きましょう。",
       "ko": "오늘 있었던 좋은 일 세 가지를 작아도 적어 보세요.",
-      "zh": "写下今天发生的三件好事，再小也可以。"
+      "zh": "写下今天发生的三件好事，再小也可以。",
+      "nl": "Schrijf drie goede dingen op die vandaag gebeurden, hoe klein ook.",
+      "hi": "आज हुई तीन अच्छी बातें लिखें, चाहे वे कितनी भी छोटी हों।",
+      "uk": "Запиши три хороші речі, що сталися сьогодні, навіть найменші.",
+      "ar": "اكتب ثلاثة أشياء جميلة حدثت اليوم، مهما كانت صغيرة.",
+      "id": "Tulis tiga hal baik yang terjadi hari ini, sekecil apa pun.",
+      "vi": "Viết ra ba điều tốt đẹp đã xảy ra hôm nay, dù nhỏ đến đâu.",
+      "th": "จดสามสิ่งดี ๆ ที่เกิดขึ้นวันนี้ ไม่ว่าจะเล็กแค่ไหน",
+      "zh-tw": "寫下今天發生的三件好事，再小也可以。",
+      "zh-TW": "寫下今天發生的三件好事，再小也可以。"
      }
     },
     {
@@ -914,7 +1310,16 @@
       "it": "Scegli il tuo rituale preferito della settimana e trasformalo in abitudine.",
       "ja": "今週いちばん良かった習慣を選んで、続けていきましょう。",
       "ko": "이번 주 가장 좋았던 의식을 골라 습관으로 만들어 보세요.",
-      "zh": "选出本周你最喜欢的小仪式，把它变成习惯。"
+      "zh": "选出本周你最喜欢的小仪式，把它变成习惯。",
+      "nl": "Kies je favoriete ritueel van de week en maak er een gewoonte van.",
+      "hi": "हफ़्ते की अपनी पसंदीदा आदत चुनें और उसे रोज़ की आदत बना लें।",
+      "uk": "Обери свій улюблений ритуал тижня й зроби його звичкою.",
+      "ar": "اختر طقسك المفضّل هذا الأسبوع واجعله عادة.",
+      "id": "Pilih ritual favoritmu minggu ini dan jadikan kebiasaan.",
+      "vi": "Chọn nghi thức bạn thích nhất trong tuần và biến nó thành thói quen.",
+      "th": "เลือกกิจวัตรที่คุณชอบที่สุดของสัปดาห์ แล้วทำให้เป็นนิสัย",
+      "zh-tw": "選出本週你最喜歡的小儀式，把它變成習慣。",
+      "zh-TW": "選出本週你最喜歡的小儀式，把它變成習慣。"
      }
     }
    ]
@@ -931,7 +1336,16 @@
     "it": "7 giorni per ridurre lo stress",
     "ja": "ストレスを和らげる7日間",
     "ko": "스트레스를 낮추는 7일",
-    "zh": "7天缓解压力"
+    "zh": "7天缓解压力",
+    "nl": "7 dagen minder stress",
+    "hi": "तनाव कम करने के 7 दिन",
+    "uk": "7 днів, щоб знизити стрес",
+    "ar": "7 أيام لتخفيف التوتر",
+    "id": "7 hari untuk menurunkan stres",
+    "vi": "7 ngày giảm căng thẳng",
+    "th": "7 วันเพื่อลดความเครียด",
+    "zh-tw": "7天緩解壓力",
+    "zh-TW": "7天緩解壓力"
    },
    "descripcion": {
     "es": "Siete días de pausas guiadas y hábitos simples para recuperar la calma en medio de la rutina.",
@@ -942,7 +1356,16 @@
     "it": "Sette giorni di pause guidate e abitudini semplici per ritrovare la calma nella routine.",
     "ja": "ガイド付きの休憩とシンプルな習慣で、日常の中に穏やかさを取り戻す7日間。",
     "ko": "가이드 휴식과 간단한 습관으로 일상 속 평온을 되찾는 7일.",
-    "zh": "七天的引导休息与简单习惯，在日常中找回平静。"
+    "zh": "七天的引导休息与简单习惯，在日常中找回平静。",
+    "nl": "Zeven dagen met begeleide pauzes en eenvoudige gewoontes om rust te vinden midden in je routine.",
+    "hi": "निर्देशित विरामों और आसान आदतों के सात दिन, ताकि दिनचर्या के बीच भी शांति मिले।",
+    "uk": "Сім днів керованих пауз і простих звичок, щоб знайти спокій посеред буднів.",
+    "ar": "سبعة أيام من الاستراحات الموجَّهة والعادات البسيطة لتجد الهدوء وسط روتينك.",
+    "id": "Tujuh hari jeda terpandu dan kebiasaan sederhana untuk menemukan ketenangan di tengah rutinitas.",
+    "vi": "Bảy ngày với những khoảng nghỉ có hướng dẫn và thói quen đơn giản để tìm bình yên giữa nhịp sống thường ngày.",
+    "th": "เจ็ดวันของการพักแบบมีผู้นำและนิสัยง่าย ๆ เพื่อค้นพบความสงบท่ามกลางกิจวัตรประจำวัน",
+    "zh-tw": "七天的引導休息與簡單習慣，在日常中找回平靜。",
+    "zh-TW": "七天的引導休息與簡單習慣，在日常中找回平靜。"
    },
    "dias": [
     {
@@ -957,7 +1380,16 @@
       "it": "Imposta tre sveglie oggi per una pausa di un minuto respirando.",
       "ja": "今日は3回アラームをかけて、1分間の呼吸休憩をとりましょう。",
       "ko": "오늘 세 번 알람을 맞춰 1분 동안 호흡하며 쉬어 보세요.",
-      "zh": "今天设三个闹钟，每次停下来呼吸一分钟。"
+      "zh": "今天设三个闹钟，每次停下来呼吸一分钟。",
+      "nl": "Zet vandaag drie wekkers voor een ademhalingspauze van één minuut.",
+      "hi": "आज एक मिनट के श्वास विराम के लिए तीन अलार्म लगाएँ।",
+      "uk": "Постав сьогодні три будильники на хвилинну дихальну паузу.",
+      "ar": "اضبط اليوم ثلاثة منبّهات لاستراحة تنفّس مدتها دقيقة.",
+      "id": "Pasang tiga alarm hari ini untuk jeda napas satu menit.",
+      "vi": "Hôm nay hãy đặt ba báo thức cho một phút nghỉ để hít thở.",
+      "th": "วันนี้ตั้งนาฬิกาปลุกสามครั้ง เพื่อพักหายใจหนึ่งนาที",
+      "zh-tw": "今天設三個鬧鐘，每次停下來呼吸一分鐘。",
+      "zh-TW": "今天設三個鬧鐘，每次停下來呼吸一分鐘。"
      }
     },
     {
@@ -972,7 +1404,16 @@
       "it": "Fai una passeggiata di 10 minuti senza il telefono in mano.",
       "ja": "スマホを持たずに10分間散歩しましょう。",
       "ko": "휴대폰 없이 10분 동안 걸어 보세요.",
-      "zh": "不拿手机，出去走10分钟。"
+      "zh": "不拿手机，出去走10分钟。",
+      "nl": "Maak een wandeling van 10 minuten zonder je telefoon in je hand.",
+      "hi": "फ़ोन हाथ में लिए बिना 10 मिनट टहलें।",
+      "uk": "Прогуляйся 10 хвилин без телефона в руці.",
+      "ar": "امشِ 10 دقائق دون أن يكون هاتفك في يدك.",
+      "id": "Jalan kaki 10 menit tanpa memegang ponsel.",
+      "vi": "Đi bộ 10 phút mà không cầm điện thoại trên tay.",
+      "th": "เดินเล่น 10 นาทีโดยไม่ถือโทรศัพท์ไว้ในมือ",
+      "zh-tw": "不拿手機，出去走10分鐘。",
+      "zh-TW": "不拿手機，出去走10分鐘。"
      }
     },
     {
@@ -987,7 +1428,16 @@
       "it": "Scegli un solo compito importante per oggi e finiscilo per primo.",
       "ja": "今日は大切なタスクを1つだけ選び、最初に終わらせましょう。",
       "ko": "오늘 중요한 일 하나만 골라 먼저 끝내 보세요.",
-      "zh": "今天只选一件重要的事，先把它完成。"
+      "zh": "今天只选一件重要的事，先把它完成。",
+      "nl": "Kies vandaag maar één belangrijke taak en maak die als eerste af.",
+      "hi": "आज सिर्फ़ एक ज़रूरी काम चुनें और उसे सबसे पहले पूरा करें।",
+      "uk": "Обери сьогодні лише одну важливу справу й виконай її першою.",
+      "ar": "اختر اليوم مهمة واحدة مهمّة وأنجزها أولًا.",
+      "id": "Pilih satu tugas penting saja hari ini dan selesaikan lebih dulu.",
+      "vi": "Hôm nay chỉ chọn một việc quan trọng và hoàn thành nó trước tiên.",
+      "th": "วันนี้เลือกงานสำคัญเพียงอย่างเดียว และทำให้เสร็จเป็นอย่างแรก",
+      "zh-tw": "今天只選一件重要的事，先把它完成。",
+      "zh-TW": "今天只選一件重要的事，先把它完成。"
      }
     },
     {
@@ -1002,7 +1452,16 @@
       "it": "Quando sbagli oggi, parlati come parleresti a un amico.",
       "ja": "今日失敗したら、友だちに話すように自分に話しかけましょう。",
       "ko": "오늘 실수하면 친구에게 말하듯 나에게 말해 보세요.",
-      "zh": "今天犯错时，像对朋友那样对自己说话。"
+      "zh": "今天犯错时，像对朋友那样对自己说话。",
+      "nl": "Als je vandaag een fout maakt, praat dan tegen jezelf zoals je tegen een vriend zou doen.",
+      "hi": "आज कोई गलती हो तो खुद से वैसे बात करें जैसे किसी दोस्त से करते।",
+      "uk": "Якщо сьогодні помилишся, говори з собою так, як говорив би з другом.",
+      "ar": "إذا أخطأت اليوم، فتحدّث إلى نفسك كما تتحدّث إلى صديق.",
+      "id": "Jika hari ini kamu berbuat salah, bicaralah pada dirimu seperti pada seorang teman.",
+      "vi": "Nếu hôm nay bạn mắc lỗi, hãy nói với mình như nói với một người bạn.",
+      "th": "ถ้าวันนี้คุณทำพลาด ให้พูดกับตัวเองเหมือนพูดกับเพื่อน",
+      "zh-tw": "今天犯錯時，像對朋友那樣對自己說話。",
+      "zh-TW": "今天犯錯時，像對朋友那樣對自己說話。"
      }
     },
     {
@@ -1017,7 +1476,16 @@
       "it": "Bevi acqua e allunga collo e spalle ogni due ore.",
       "ja": "2時間ごとに水を飲み、首と肩をストレッチしましょう。",
       "ko": "두 시간마다 물을 마시고 목과 어깨를 스트레칭하세요.",
-      "zh": "每两小时喝水，伸展一下脖子和肩膀。"
+      "zh": "每两小时喝水，伸展一下脖子和肩膀。",
+      "nl": "Drink water en rek je nek en schouders elke twee uur.",
+      "hi": "हर दो घंटे में पानी पिएँ और गर्दन व कंधों को स्ट्रेच करें।",
+      "uk": "Кожні дві години пий воду й розминай шию та плечі.",
+      "ar": "اشرب الماء ومدّد رقبتك وكتفيك كل ساعتين.",
+      "id": "Minum air dan regangkan leher serta bahu setiap dua jam.",
+      "vi": "Uống nước và giãn cổ, vai mỗi hai giờ.",
+      "th": "ดื่มน้ำ และยืดคอกับไหล่ทุกสองชั่วโมง",
+      "zh-tw": "每兩小時喝水，伸展一下脖子和肩膀。",
+      "zh-TW": "每兩小時喝水，伸展一下脖子和肩膀。"
      }
     },
     {
@@ -1032,7 +1500,16 @@
       "it": "Scrivi cosa ti stressa di più e una piccola cosa che puoi cambiare.",
       "ja": "いちばんストレスになることと、変えられる小さなことを1つ書きましょう。",
       "ko": "가장 스트레스를 주는 일과 바꿀 수 있는 작은 한 가지를 적어 보세요.",
-      "zh": "写下最让你有压力的事，以及一件你能改变的小事。"
+      "zh": "写下最让你有压力的事，以及一件你能改变的小事。",
+      "nl": "Schrijf op wat je het meeste stress geeft en één klein ding dat je kunt veranderen.",
+      "hi": "लिखें कि आपको सबसे ज़्यादा तनाव किस बात से होता है और एक छोटी चीज़ जो आप बदल सकते हैं।",
+      "uk": "Запиши, що тебе найбільше напружує, і одну дрібницю, яку можеш змінити.",
+      "ar": "اكتب أكثر ما يوترك وشيئًا صغيرًا واحدًا يمكنك تغييره.",
+      "id": "Tulis hal yang paling membuatmu stres dan satu hal kecil yang bisa kamu ubah.",
+      "vi": "Viết ra điều khiến bạn căng thẳng nhất và một điều nhỏ bạn có thể thay đổi.",
+      "th": "จดสิ่งที่ทำให้คุณเครียดที่สุด และสิ่งเล็ก ๆ หนึ่งอย่างที่คุณเปลี่ยนได้",
+      "zh-tw": "寫下最讓你有壓力的事，以及一件你能改變的小事。",
+      "zh-TW": "寫下最讓你有壓力的事，以及一件你能改變的小事。"
      }
     },
     {
@@ -1047,7 +1524,16 @@
       "it": "Domani non guardare il telefono nei primi 15 minuti della giornata.",
       "ja": "明日は、起きてから15分間スマホを見ないようにしましょう。",
       "ko": "내일은 하루의 첫 15분 동안 휴대폰을 보지 마세요.",
-      "zh": "明天起床后的前15分钟不要看手机。"
+      "zh": "明天起床后的前15分钟不要看手机。",
+      "nl": "Kijk morgen de eerste 15 minuten van de dag niet op je telefoon.",
+      "hi": "कल दिन के पहले 15 मिनट फ़ोन न देखें।",
+      "uk": "Завтра не дивися в телефон перші 15 хвилин дня.",
+      "ar": "غدًا، لا تنظر إلى هاتفك في أول 15 دقيقة من يومك.",
+      "id": "Besok, jangan lihat ponselmu selama 15 menit pertama di pagi hari.",
+      "vi": "Ngày mai, đừng nhìn điện thoại trong 15 phút đầu tiên của ngày.",
+      "th": "พรุ่งนี้ อย่าดูโทรศัพท์ใน 15 นาทีแรกของวัน",
+      "zh-tw": "明天起床後的前15分鐘不要看手機。",
+      "zh-TW": "明天起床後的前15分鐘不要看手機。"
      }
     }
    ]
