@@ -79,6 +79,7 @@
     "fr": "guiadas/fr/calma-rapida.m4a",
     "de": "guiadas/de/calma-rapida.m4a",
     "it": "guiadas/it/calma-rapida.m4a",
+    "ja": "guiadas/ja/calma-rapida.m4a",
     "ko": "guiadas/ko/calma-rapida.m4a",
     "zh": "guiadas/zh/calma-rapida.m4a"
    },
@@ -121,7 +122,10 @@
     "pt": "guiadas/pt/ola-ansiedad.m4a",
     "fr": "guiadas/fr/ola-ansiedad.m4a",
     "de": "guiadas/de/ola-ansiedad.m4a",
-    "it": "guiadas/it/ola-ansiedad.m4a"
+    "it": "guiadas/it/ola-ansiedad.m4a",
+    "ja": "guiadas/ja/ola-ansiedad.m4a",
+    "ko": "guiadas/ko/ola-ansiedad.m4a",
+    "zh": "guiadas/zh/ola-ansiedad.m4a"
    },
    "gratis": true,
    "objetivos": [
@@ -205,7 +209,9 @@
     "fr": "guiadas/fr/soltar-preocupaciones.m4a",
     "de": "guiadas/de/soltar-preocupaciones.m4a",
     "it": "guiadas/it/soltar-preocupaciones.m4a",
-    "ja": "guiadas/ja/soltar-preocupaciones.m4a"
+    "ja": "guiadas/ja/soltar-preocupaciones.m4a",
+    "ko": "guiadas/ko/soltar-preocupaciones.m4a",
+    "zh": "guiadas/zh/soltar-preocupaciones.m4a"
    },
    "gratis": false,
    "objetivos": [
@@ -291,7 +297,9 @@
     "fr": "guiadas/fr/relajacion-muscular.m4a",
     "de": "guiadas/de/relajacion-muscular.m4a",
     "it": "guiadas/it/relajacion-muscular.m4a",
-    "ja": "guiadas/ja/relajacion-muscular.m4a"
+    "ja": "guiadas/ja/relajacion-muscular.m4a",
+    "ko": "guiadas/ko/relajacion-muscular.m4a",
+    "zh": "guiadas/zh/relajacion-muscular.m4a"
    },
    "gratis": false,
    "objetivos": [
@@ -332,7 +340,10 @@
     "pt": "guiadas/pt/pausa-trabajo.m4a",
     "fr": "guiadas/fr/pausa-trabajo.m4a",
     "de": "guiadas/de/pausa-trabajo.m4a",
-    "it": "guiadas/it/pausa-trabajo.m4a"
+    "it": "guiadas/it/pausa-trabajo.m4a",
+    "ja": "guiadas/ja/pausa-trabajo.m4a",
+    "ko": "guiadas/ko/pausa-trabajo.m4a",
+    "zh": "guiadas/zh/pausa-trabajo.m4a"
    },
    "gratis": false,
    "objetivos": [
@@ -366,14 +377,17 @@
     "ko": "공부나 일을 시작하기 전에 주의를 한곳에 모아요.",
     "zh": "学习或工作前，把注意力集中到一处。"
    },
-   "duracionMin": 3,
+   "duracionMin": 4,
    "audio": {
     "es": "guiadas/es/mente-clara.m4a",
     "en": "guiadas/en/mente-clara.m4a",
     "pt": "guiadas/pt/mente-clara.m4a",
     "fr": "guiadas/fr/mente-clara.m4a",
     "de": "guiadas/de/mente-clara.m4a",
-    "it": "guiadas/it/mente-clara.m4a"
+    "it": "guiadas/it/mente-clara.m4a",
+    "ja": "guiadas/ja/mente-clara.m4a",
+    "ko": "guiadas/ko/mente-clara.m4a",
+    "zh": "guiadas/zh/mente-clara.m4a"
    },
    "gratis": false,
    "objetivos": [
@@ -413,7 +427,10 @@
     "pt": "guiadas/pt/gratitud-noche.m4a",
     "fr": "guiadas/fr/gratitud-noche.m4a",
     "de": "guiadas/de/gratitud-noche.m4a",
-    "it": "guiadas/it/gratitud-noche.m4a"
+    "it": "guiadas/it/gratitud-noche.m4a",
+    "ja": "guiadas/ja/gratitud-noche.m4a",
+    "ko": "guiadas/ko/gratitud-noche.m4a",
+    "zh": "guiadas/zh/gratitud-noche.m4a"
    },
    "gratis": false,
    "objetivos": [
@@ -454,7 +471,10 @@
     "pt": "guiadas/pt/amabilidad.m4a",
     "fr": "guiadas/fr/amabilidad.m4a",
     "de": "guiadas/de/amabilidad.m4a",
-    "it": "guiadas/it/amabilidad.m4a"
+    "it": "guiadas/it/amabilidad.m4a",
+    "ja": "guiadas/ja/amabilidad.m4a",
+    "ko": "guiadas/ko/amabilidad.m4a",
+    "zh": "guiadas/zh/amabilidad.m4a"
    },
    "gratis": false,
    "objetivos": [
@@ -495,7 +515,10 @@
     "pt": "guiadas/pt/despertar-calma.m4a",
     "fr": "guiadas/fr/despertar-calma.m4a",
     "de": "guiadas/de/despertar-calma.m4a",
-    "it": "guiadas/it/despertar-calma.m4a"
+    "it": "guiadas/it/despertar-calma.m4a",
+    "ja": "guiadas/ja/despertar-calma.m4a",
+    "ko": "guiadas/ko/despertar-calma.m4a",
+    "zh": "guiadas/zh/despertar-calma.m4a"
    },
    "gratis": false,
    "objetivos": [
@@ -536,7 +559,10 @@
     "pt": "guiadas/pt/faro-bahia.m4a",
     "fr": "guiadas/fr/faro-bahia.m4a",
     "de": "guiadas/de/faro-bahia.m4a",
-    "it": "guiadas/it/faro-bahia.m4a"
+    "it": "guiadas/it/faro-bahia.m4a",
+    "ja": "guiadas/ja/faro-bahia.m4a",
+    "ko": "guiadas/ko/faro-bahia.m4a",
+    "zh": "guiadas/zh/faro-bahia.m4a"
    },
    "gratis": true,
    "objetivos": [
@@ -569,14 +595,17 @@
     "ko": "기차의 리듬에 흔들리며 떠나는 포근한 시골 여행.",
     "zh": "随着列车的节奏，在乡间温暖地旅行。"
    },
-   "duracionMin": 6,
+   "duracionMin": 5,
    "audio": {
     "es": "guiadas/es/tren-noche.m4a",
     "en": "guiadas/en/tren-noche.m4a",
     "pt": "guiadas/pt/tren-noche.m4a",
     "fr": "guiadas/fr/tren-noche.m4a",
     "de": "guiadas/de/tren-noche.m4a",
-    "it": "guiadas/it/tren-noche.m4a"
+    "it": "guiadas/it/tren-noche.m4a",
+    "ja": "guiadas/ja/tren-noche.m4a",
+    "ko": "guiadas/ko/tren-noche.m4a",
+    "zh": "guiadas/zh/tren-noche.m4a"
    },
    "gratis": false,
    "objetivos": [
@@ -616,7 +645,10 @@
     "pt": "guiadas/pt/cabana-lluvia.m4a",
     "fr": "guiadas/fr/cabana-lluvia.m4a",
     "de": "guiadas/de/cabana-lluvia.m4a",
-    "it": "guiadas/it/cabana-lluvia.m4a"
+    "it": "guiadas/it/cabana-lluvia.m4a",
+    "ja": "guiadas/ja/cabana-lluvia.m4a",
+    "ko": "guiadas/ko/cabana-lluvia.m4a",
+    "zh": "guiadas/zh/cabana-lluvia.m4a"
    },
    "gratis": false,
    "objetivos": [
@@ -656,7 +688,10 @@
     "pt": "guiadas/pt/jardin-luna.m4a",
     "fr": "guiadas/fr/jardin-luna.m4a",
     "de": "guiadas/de/jardin-luna.m4a",
-    "it": "guiadas/it/jardin-luna.m4a"
+    "it": "guiadas/it/jardin-luna.m4a",
+    "ja": "guiadas/ja/jardin-luna.m4a",
+    "ko": "guiadas/ko/jardin-luna.m4a",
+    "zh": "guiadas/zh/jardin-luna.m4a"
    },
    "gratis": false,
    "objetivos": [
@@ -696,7 +731,10 @@
     "pt": "guiadas/pt/osito-estrellas.m4a",
     "fr": "guiadas/fr/osito-estrellas.m4a",
     "de": "guiadas/de/osito-estrellas.m4a",
-    "it": "guiadas/it/osito-estrellas.m4a"
+    "it": "guiadas/it/osito-estrellas.m4a",
+    "ja": "guiadas/ja/osito-estrellas.m4a",
+    "ko": "guiadas/ko/osito-estrellas.m4a",
+    "zh": "guiadas/zh/osito-estrellas.m4a"
    },
    "gratis": true,
    "objetivos": [
@@ -736,7 +774,10 @@
     "pt": "guiadas/pt/ballena-nanas.m4a",
     "fr": "guiadas/fr/ballena-nanas.m4a",
     "de": "guiadas/de/ballena-nanas.m4a",
-    "it": "guiadas/it/ballena-nanas.m4a"
+    "it": "guiadas/it/ballena-nanas.m4a",
+    "ja": "guiadas/ja/ballena-nanas.m4a",
+    "ko": "guiadas/ko/ballena-nanas.m4a",
+    "zh": "guiadas/zh/ballena-nanas.m4a"
    },
    "gratis": false,
    "objetivos": [
